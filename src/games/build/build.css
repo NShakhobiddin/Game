@@ -1,0 +1,187 @@
+/* Texnika oroli */
+.bu-wrap {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 0.3rem 1rem 0.6rem;
+}
+.bu-card {
+  position: relative;
+  flex: none;
+  border-radius: 1.6rem;
+  overflow: hidden;
+  background: #ddf2ff;
+  box-shadow: 0 0.4rem 0 var(--line-2), inset 0 0 0 0.2rem #fff;
+}
+.bu-scene {
+  display: block;
+  width: 100%;
+  aspect-ratio: 340 / 200;
+}
+.bu-scene.is-mini {
+  width: 100%;
+  aspect-ratio: 1.89;
+  border-radius: 0.8rem;
+}
+.bu-scene.is-done {
+  animation: right-pulse 0.7s ease-out;
+}
+.bu-in {
+  animation: bu-in 0.7s ease-out both;
+}
+@keyframes bu-in {
+  from { transform: translateX(-170px); }
+}
+
+/* Mashinalarning ish harakati */
+.mc--exc.is-work .mc-part { animation: mc-dig 0.75s ease-in-out; }
+.mc--dump.is-work .mc-part { animation: mc-tilt 0.78s ease-in-out; }
+.mc--dozer.is-work .mc-part { animation: mc-blade 0.75s ease-in-out; }
+.mc--mixer.is-work .mc-part { animation: mc-spin 0.75s linear; }
+.mc--crane.is-work .mc-part { animation: mc-lift 0.75s ease-in-out; }
+.mc--roller.is-work .mc-part { animation: mc-roll 0.75s ease-in-out; }
+.mc--truck.is-work .mc-part { animation: mc-bob 0.38s ease-in-out 2; }
+.mc.is-bob { animation: mc-bob 0.38s ease-in-out 2; }
+@keyframes mc-dig {
+  40% { transform: rotate(21deg); }
+  70% { transform: rotate(-7deg); }
+}
+@keyframes mc-tilt {
+  35%, 65% { transform: rotate(-27deg); }
+}
+@keyframes mc-blade {
+  30% { transform: rotate(-9deg); }
+  60% { transform: rotate(2deg); }
+}
+@keyframes mc-spin {
+  to { transform: translateX(48px); }
+}
+@keyframes mc-lift {
+  45% { transform: rotate(-9deg); }
+}
+@keyframes mc-roll {
+  to { transform: rotate(360deg); }
+}
+@keyframes mc-bob {
+  50% { transform: translateY(-3px); }
+}
+
+/* Tanlov va ish tugmasi */
+.bu-panel {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.bu-opts .choice {
+  min-height: 0;
+  padding: 0.5rem 0.3rem 0.6rem;
+  font-size: 1rem;
+}
+.bu-opts .choice__pic {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 240 / 150;
+}
+.bu-opts.choices--2 .choice__pic {
+  width: 86%;
+  margin: 0 auto;
+}
+.bu-act {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+.bu-go {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 11.5rem;
+  height: 11.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--g);
+  box-shadow: 0 0.6rem 0 var(--gd), inset 0 0 0 0.4rem rgba(255, 255, 255, 0.35);
+  color: #fff;
+  font: 800 1.7rem/1 var(--font-head);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+.bu-go img {
+  width: 7.4rem;
+  height: 4.6rem;
+  margin-top: -0.4rem;
+  filter: drop-shadow(0 0.2rem 0.2rem rgba(0, 0, 0, 0.25));
+}
+.bu-go:active,
+.bu-go.is-busy {
+  transform: translateY(0.4rem);
+  box-shadow: 0 0.2rem 0 var(--gd), inset 0 0 0 0.4rem rgba(255, 255, 255, 0.35);
+}
+.bu-go:disabled {
+  filter: saturate(0.5);
+  opacity: 0.8;
+}
+.bu-pips {
+  display: flex;
+  gap: 0.5rem;
+}
+.bu-pips i {
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: inset 0 0 0 0.16rem var(--line-2);
+  transition: background 0.2s, transform 0.2s;
+}
+.bu-pips i.is-on {
+  background: var(--green);
+  box-shadow: none;
+  transform: scale(1.15);
+}
+
+/* G'alaba yulduzlari */
+.bu-stars {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.bu-stars i {
+  position: absolute;
+  top: 12%;
+  font: 800 2rem/1 system-ui, sans-serif;
+  font-style: normal;
+  color: #ffc83d;
+  text-shadow: 0 0.12rem 0 #e09a00;
+  animation: pop-in 0.5s ease-out both, float 2s ease-in-out infinite 0.5s;
+}
+
+/* Reja kartalari (Qiyin bosqich) */
+.bu-order.order {
+  gap: 0.7rem;
+}
+.bu-order .order__grid {
+  gap: 0.55rem;
+}
+.bu-order .choice {
+  min-height: 0;
+  padding: 0.35rem 0.35rem 0.4rem;
+  font-size: 0.95rem;
+}
+.bu-order .choice__label {
+  margin-top: 0.2rem;
+}
+.bu-order .order__in {
+  width: 92%;
+  height: 92%;
+}
+.bu-order .order__in .bu-scene {
+  aspect-ratio: 1;
+  border-radius: 0.6rem;
+}

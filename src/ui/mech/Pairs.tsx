@@ -102,7 +102,7 @@ export function Pairs(p: PairsProps) {
   };
 
   return (
-    <div class={`pairs pairs--${cols} ${n > 8 ? 'pairs--sm' : ''}`}>
+    <div class={`pairs pairs--${cols} ${n > 8 ? 'pairs--sm' : ''}`} style={{ '--rows': Math.ceil(n / cols) }}>
       {cards.map((c) => {
         const isFound = found.includes(c.pair);
         const isOpen = open.includes(c.key);

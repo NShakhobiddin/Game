@@ -107,21 +107,25 @@
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   align-content: center;
-  gap: 0.8rem;
+  --gap: 0.8rem;
+  gap: var(--gap);
   padding: 0.6rem 1rem;
+  container-type: size;
 }
 .pairs--3 {
   grid-template-columns: repeat(3, 1fr);
 }
 .pairs--4 {
   grid-template-columns: repeat(4, 1fr);
-  gap: 0.55rem;
+  --gap: 0.55rem;
 }
 .pcard {
   position: relative;
   aspect-ratio: 1 / 1.08;
   max-height: 9.5rem;
   width: 100%;
+  /* Kichik ekranda barcha qatorlar sig'ishi uchun karta balandlik bo'yicha ham cheklanadi */
+  width: min(100%, (100cqh - 1.2rem - (var(--rows, 2) - 1) * var(--gap)) / var(--rows, 2) / 1.08);
   justify-self: center;
   border-radius: 1.4rem;
   perspective: 40rem;

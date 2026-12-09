@@ -4,3 +4,4 @@ Telegram Mini App ko'rinishidagi loyiha. Asosiy auditoriya 4–8 yoshli bolalar.
 
 - 📄 To'liq tahlil va konsepsiya: [docs/konsepsiya-va-tahlil.md](docs/konsepsiya-va-tahlil.md)
 - 💡 10 ta aniq g'oya: [14-bo'lim](docs/konsepsiya-va-tahlil.md#14-yakuniy-10-ta-aniq-goya)
+- 📱 Yagona ilova: 12 ta o'yin va ota-ona oynasi: [15-bo'lim](docs/konsepsiya-va-tahlil.md#15-yagona-ilova-tuzilishi-12-ta-oyin-va-ota-ona-oynasi)

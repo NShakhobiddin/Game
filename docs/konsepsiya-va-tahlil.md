@@ -733,6 +733,114 @@ tg.HapticFeedback.impactOccurred('light');     // har bosishda yengil tebranish
 
 ---
 
+## 15. Yagona ilova: tuzilishi, 12 ta o'yin va ota-ona oynasi
+
+> Talab: **bitta ilova**, **4–8 yosh**, ichida bir nechta o'yin, har biri boshqa bilimni o'rgatadi. Ota-ona uchun **alohida hisobot oynasi**.
+
+### 15.1. Ilova tuzilishi
+
+Ilova ikki qismdan iborat: **🧒 Bola olami** (xarita, o'yinlar, albom) va **👨‍👩‍👧 Ota-ona oynasi** (hisobot va sozlamalar, qulf bilan yopilgan).
+
+```
+[Birinchi ochilish]
+  Ota-ona: bolaning ismi va yoshi (4–8)
+  Bola: "Nimani yaxshi ko'rasan?" (8 ta rasmdan 1–3 tasini tanlaydi)
+        ↓
+[Bosh ekran: Bilim orollari xaritasi]
+  ├── 12 ta orol, har biri bitta o'yin
+  ├── ⭐ "Bugungi sayohat": Hudhud taklif qilgan 3 ta o'yin
+  ├── 📖 Mening albomim (barcha o'yinlardagi stikerlar)
+  └── 🔒 Ota-ona oynasi (faqat darvoza orqali)
+```
+
+### 15.2. Ilovadagi 12 ta o'yin
+
+| # | O'yin | Orol | Nimani o'rgatadi | 4–5 yosh | 6–8 yosh | Ko'nikmalar |
+|---|---|---|---|---|---|---|
+| 1 | 🚀 **Raketa ustaxonasi** | Koinot | Sayyoralar, tortishish kuchi | 3 qism, 5 dan teskari sanash | 4 qism, 10 dan sanash, sayyoralarni tartiblash | Mantiq, sanash |
+| 2 | 🛂 **Dunyo pasporti** | Bayroqlar | Bayroqlar, davlatlar, poytaxtlar | Yo'riqnoma bilan bo'yash | Bayroqni 3 soniya ko'rib, xotiradan bo'yash. Poytaxtlar | Xotira, ranglar |
+| 3 | 👋 **Salom, dunyo!** | Tillar | Salomlashish, birinchi inglizcha va ruscha so'zlar | So'zni eshitib rasmni bosish (2–3 variant) | 4 variant, so'zni ovoz chiqarib takrorlash | Nutq, eshitish |
+| 4 | 🦖 **Kichik paleontolog** | Dinozavrlar | Dinozavrlar, o'lcham | 3 ta suyak | 5 ta suyak va "Nima yeydi?" savoli | Mayda motorika, kuzatuvchanlik |
+| 5 | 🩻 **Rentgen ko'zoynak** | Tana | A'zolar va ularning vazifasi | 3 ta a'zoni topish | 5 ta a'zo va "Qaysi a'zo bilan nafas olamiz?" | Dunyoqarash, diqqat |
+| 6 | 🚦 **Shahar qutqaruvchilari** | Mashinalar | Svetofor, 101–104 raqamlari | Raqamlar yoritib ko'rsatiladi | Raqamni xotiradan terish | Xavfsizlik, xotira |
+| 7 | 🏗️ **Qurilish maydoni** | Texnika | Qurilish mashinalari | Har qadamda 3 ta tanlov | Qadamlar tartibini o'zi tuzadi | Ketma-ketlik, mantiq |
+| 8 | ⏳ **Vaqt mashinasi** | Tarix | Davrlar, allomalar | Ortiqcha narsani topish | Davrlarni tartiblash | Tasniflash, vaqt tushunchasi |
+| 9 | 🤖 **Robotni uyiga olib bor** | Kodlash | Algoritm | 4×4 maydon, 3–4 buyruq | 5×5 maydon, takrorlash bloki | Algoritmik fikrlash |
+| 10 | 🦁 **Kim qayerda yashaydi?** | Hayvonlar | Yashash muhiti, ona va bola, hayvon ovozlari | 2 ta muhit | 4 ta muhit va "Nima yeydi?" | Tasniflash |
+| 11 | 🌦️ **Ob-havo sehrgari** | Tabiat | Fasllar, ob-havo, kiyinish | Hudhudni ob-havoga mos kiyintirish | Suvning tabiatda aylanishi | Sabab va natija |
+| 12 | 🥁 **Cholg'ular orkestri** | Musiqa | Milliy va jahon cholg'ulari, ritm | Tovushdan cholg'uni topish | Doira ritmini takrorlash | Eshitish, ritm, xotira |
+
+### 15.3. O'yinlarni bitta ilovaga bog'laydigan 6 ta g'oya
+
+1. **Bitta qahramon.** Hudhud har bir o'yinda bor va kiyimi orolga moslashadi: Koinotda skafandr, Qurilishda kaska kiyadi.
+2. **Bitta albom.** Barcha o'yinlardagi stikerlar bitta "Mening ensiklopediyam" albomiga yig'iladi (taxminan 100 ta stiker).
+3. **"Bugungi sayohat".** Har kuni Hudhud 3 ta o'yin taklif qiladi: **bitta sevimli, bitta yangi va bitta takrorlash uchun**. Jami 10–15 daqiqa davom etadi va "uxlash marosimi" bilan tugaydi. Shu tarzda cheksiz o'ynash emas, kunlik ritm paydo bo'ladi.
+4. **Ko'priklar.** O'yin tugagach, Hudhud boshqa orolga yo'l ko'rsatadi: "Bilasanmi? Ulug'bek ham yulduzlarni o'rgangan. Vaqt mashinasiga boramizmi?"
+5. **Qiyinlik bolaga moslashadi.** Boshlang'ich darajani ota-ona kiritgan yosh belgilaydi. Bola ketma-ket 3 marta to'g'ri javob bersa, o'yin qiyinlashadi. 2 marta xato qilsa, osonlashadi.
+6. **Hamma o'yinlarda bir xil qoidalar.** Uy tugmasi doim chap yuqorida, Hudhud doim pastda gapiradi. Bola 4 soniya hech narsa qilmasa, ko'rsatuvchi qo'l 👆 nima qilishni ko'rsatadi. G'alaba ekrani ham hamma joyda bir xil. **Bola bitta o'yinni o'rgansa, qolganlarini ham tushunadi.**
+
+### 15.4. Ota-ona oynasi
+
+**Kirish:** 🔒 belgisi bosilgach, ota-ona darvozasi chiqadi. Masalan, "7 × 8 = ?" kabi misolni yechish yoki 3 soniya bosib turib son kiritish kerak. Bola bu oynaga tasodifan kirib qolmaydi.
+
+```
+┌─────────────────────────────────────┐
+│ ← Ota-ona oynasi              ⚙️    │
+│ Aziza · 5 yosh   [Aziza] [Sardor]   │
+│ Bugun: 12 / 20 daqiqa  ▓▓▓▓▓▓░░░    │
+├─────────────────────────────────────┤
+│ 📅 Shu hafta                        │
+│   Du  Se  Ch  Pa  Ju  Sh  Ya         │
+│   ▇   ▅   ▂   ▇   ▃   ·   ▆          │
+│   5 kun · 64 daqiqa · 14 yangi bilim │
+├─────────────────────────────────────┤
+│ 🧭 Qiziqish xaritasi                │
+│   🚀 Koinot      ▓▓▓▓▓▓▓▓  35%      │
+│   🦖 Dinozavrlar ▓▓▓▓▓     22%      │
+│   🚗 Mashinalar  ▓▓▓       14%      │
+├─────────────────────────────────────┤
+│ 🧠 Ko'nikmalar                      │
+│   Xotira  ●●●●○    Mantiq  ●●●○○    │
+│   Diqqat  ●●●●○    Nutq    ●●○○○    │
+│   💪 Kuchli: ranglar, xotira         │
+│   🤝 Birga mashq qiling: ketma-ketlik│
+├─────────────────────────────────────┤
+│ 🆕 Nimalarni o'rgandi               │
+│   🪐 Saturn · 🇯🇵 Yaponiya · 🦴 Skelet │
+├─────────────────────────────────────┤
+│ 💬 Kechki savol                     │
+│   "Nega Oyda baland sakraymiz?"     │
+│   [Javobni ko'rish]   [So'radim ✓]   │
+├─────────────────────────────────────┤
+│ 💡 Real hayotda                     │
+│   Kechqurun birga Oyni kuzating     │
+└─────────────────────────────────────┘
+```
+
+**Oynadagi 8 ta blok:**
+
+1. **Bugun.** Shu kungi vaqt va kunlik limitning qancha qismi ishlatilgani. Bugun qaysi o'yinlar o'ynalgani.
+2. **Haftalik faollik.** 7 kunlik ustunli grafik va o'rtacha seans davomiyligi. Vaqt me'yordan oshsa, yumshoq ogohlantirish chiqadi.
+3. **Qiziqish xaritasi.** Bola qaysi orolni o'zi tanlagani va qaysi o'yinni qayta o'ynagani foizlarda ko'rsatiladi. Masalan: "Bolangiz eng ko'p koinotga qiziqyapti".
+4. **Ko'nikmalar.** Har bir o'yin ma'lum ko'nikmalarga bog'langan: xotira, mantiq, diqqat, nutq va til, sanash, mayda motorika, dunyoqarash. Hisobot **kuchli tomonlarni** va **birga mashq qilish kerak bo'lgan joylarni** ko'rsatadi. Ohang doim rag'batlantiruvchi bo'ladi, bolaga "baho" qo'yilmaydi.
+5. **Nimalarni o'rgandi.** Olingan stikerlar sanasi bilan ro'yxat qilinadi. Bittasini bossangiz, kartaning ota-ona uchun yozilgan matni ochiladi.
+6. **Kechki savol.** Bitta savol va uning javobi. Ota-ona bolasidan so'ragach, **"So'radim ✓"** tugmasini bosadi.
+7. **Real hayotda.** Bolaning qiziqishiga mos uy faoliyati, kitob yoki boriladigan joy taklif qilinadi.
+8. **Sozlamalar.** Kunlik vaqt limiti (10, 15, 20 yoki 30 daqiqa), uxlash vaqti (masalan, 20:30 dan keyin ilova ochilmaydi), yosh, **bir nechta bola profili**, ovoz, til va ma'lumotlarni o'chirish.
+
+**Qo'shimcha g'oyalar:**
+
+- 🎯 **Ota-ona maqsadi.** Ota-ona "Shu hafta bayroqlarni o'rgansin" deb belgilaydi va Hudhud o'sha orolni ko'proq taklif qiladi.
+- 📩 **Telegram orqali haftalik xabar.** Hisobotning qisqa varianti botdan keladi, ota-ona ilovani ochmasa ham ko'radi.
+- 🏅 **Oylik "rivojlanish xati".** Chiroyli rasm ko'rinishida: "Bu oy Aziza 42 ta yangi narsani o'rgandi". Uni oilaviy chatga ulashish mumkin.
+- 🔐 **Maxfiylik.** Bolaning rasmi va ovozi yig'ilmaydi. Ma'lumot faqat ota-onaning qurilmasida yoki akkauntida saqlanadi.
+
+### 15.5. Birinchi versiyaga nimalar kiradi
+
+**6 ta o'yin:** Raketa ustaxonasi, Dunyo pasporti, Kichik paleontolog, Rentgen ko'zoynak, Shahar qutqaruvchilari va Robotni uyiga olib bor. Ularga **albom va ota-ona oynasi** qo'shiladi (1–5, 7–8-bloklar). Qolgan 6 ta o'yin va Telegram orqali keladigan haftalik xabar ikkinchi versiyaga qoladi.
+
+---
+
 ## Manbalar
 
 - [The 2025 Common Sense Census: Media Use by Kids Zero to Eight](https://www.commonsensemedia.org/research/the-2025-common-sense-census-media-use-by-kids-zero-to-eight) · [Matbuot relizi](https://www.commonsensemedia.org/press-releases/digital-childhood-starts-at-age-two-landmark-study-shows-evolution-of-young-childrens-media-use)

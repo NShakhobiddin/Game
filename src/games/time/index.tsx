@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { later, mark, sample } from '@/platform/env';
 import { ModeMenu, useGame, type GameDef, type ModeDef } from '@/ui/game';
 import { Btn, Pic } from '@/ui/kit';
-import { awardUpTo, Choices, TapOrder } from '@/ui/mech';
+import { awardUpTo, Choices, TapOrder, useSteps } from '@/ui/mech';
 import { BOBO_ASKS, cardOf, ERAS, habitTask, makeSky, makeSum, oddTask, timeline } from './data';
 import { lines } from './lines';
 import './time.css';
@@ -16,25 +16,6 @@ const MODES: ModeDef[] = [
   { id: 'line', title: 'Vaqt chizigʻi', icon: 'fe:scroll' },
   { id: 'bobo', title: 'Bobomning bolaligi', icon: 'fe:old-man' },
 ];
-
-/** Bir nechta savoldan iborat raund: qadamlar hisobi va tugatish. */
-function useSteps(total: number, onEnd: () => void) {
-  const g = useGame();
-  const [at, setAt] = useState(0);
-  useEffect(() => {
-    g.progress(at, total);
-  }, [at]);
-  return {
-    at,
-    next: () => {
-      if (at + 1 < total) setAt(at + 1);
-      else {
-        g.progress(total, total);
-        onEnd();
-      }
-    },
-  };
-}
 
 function Odd() {
   const g = useGame();

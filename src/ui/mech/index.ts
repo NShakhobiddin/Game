@@ -4,7 +4,8 @@ export { Pairs, type Pair, type PairsProps } from './Pairs';
 export { Sorter, type Bin, type SortItem, type SorterProps } from './Sorter';
 export { Meet } from './Meet';
 
-import type { GameApi } from '../game';
+import { useEffect, useState } from 'preact/hooks';
+import { useGame, type GameApi } from '../game';
 
 /** Ro'yxatdagi hali ochilmagan kartalardan eng ko'pi `max` tasini beradi (mukofot kichik va ma'noli bo'lishi uchun). */
 export function awardUpTo(g: GameApi, ids: string[], max = 2): void {
@@ -16,4 +17,23 @@ export function awardUpTo(g: GameApi, ids: string[], max = 2): void {
       n++;
     }
   }
+}
+
+/** Bir nechta savoldan iborat raund: qadamlar hisobi (yuqoridagi nuqtalar) va oxirida `onEnd`. */
+export function useSteps(total: number, onEnd: () => void): { at: number; next: () => void } {
+  const g = useGame();
+  const [at, setAt] = useState(0);
+  useEffect(() => {
+    g.progress(at, total);
+  }, [at]);
+  return {
+    at,
+    next: () => {
+      if (at + 1 < total) setAt(at + 1);
+      else {
+        g.progress(total, total);
+        onEnd();
+      }
+    },
+  };
 }

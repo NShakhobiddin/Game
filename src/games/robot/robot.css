@@ -1,0 +1,212 @@
+/* Kodlash oroli */
+.rb {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.2rem 0.9rem 0.4rem;
+}
+.rb-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(100%, 20rem);
+  min-height: 2rem;
+}
+.rb-no {
+  padding: 0.2rem 0.8rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 0.2rem 0 var(--line-2);
+  font: 800 1rem/1.2 var(--font-head);
+  color: var(--gd);
+}
+.rb-stars {
+  display: flex;
+  gap: 0.2rem;
+}
+.rb-stars span {
+  width: 1.9rem;
+  height: 1.9rem;
+  filter: grayscale(1);
+  opacity: 0.4;
+  transition: all 0.25s;
+}
+.rb-stars span.is-got {
+  filter: none;
+  opacity: 1;
+  transform: scale(1.15);
+}
+.rb-board {
+  position: relative;
+  display: grid;
+  width: min(100%, 20rem, 42vh);
+  aspect-ratio: 1;
+  border-radius: 1.2rem;
+  overflow: hidden;
+  box-shadow: 0 0.4rem 0 var(--gd), 0 0 0 0.3rem var(--g);
+  background: #f4f0ff;
+}
+.rb-cell {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: #f7f4ff;
+}
+.rb-cell.is-alt {
+  background: #ebe5fb;
+}
+.rb-cell.is-home {
+  background: #d9f6e4;
+  box-shadow: inset 0 0 0 0.2rem #3bc46b;
+}
+.rb-cell .pic {
+  width: 78% !important;
+  height: 78% !important;
+}
+.rb-cell .rb-star {
+  width: 62% !important;
+  height: 62% !important;
+  animation: float 1.6s ease-in-out infinite;
+}
+.rb-bot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  transition: transform 0.38s cubic-bezier(0.4, 0, 0.3, 1);
+  pointer-events: none;
+}
+.rb-bot .pic {
+  width: 84% !important;
+  height: 84% !important;
+  filter: drop-shadow(0 0.25rem 0.2rem rgba(40, 20, 90, 0.3));
+}
+.rb-bot.is-bump .pic {
+  animation: soft-shake 0.4s 2;
+}
+.rb-bot.is-won .pic {
+  animation: hh-jump 0.5s ease-in-out 3;
+}
+.rb-prog {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 3.5rem;
+  padding: 0.35rem 0.5rem;
+  border-radius: 1.3rem;
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: inset 0 0 0 0.16rem var(--line);
+}
+.rb-slot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  padding: 0;
+  border: 0.18rem dashed var(--line-2);
+  border-radius: 0.9rem;
+  background: #fff;
+  color: #fff;
+}
+.rb-slot.is-next {
+  border-color: var(--g);
+  border-style: solid;
+}
+.rb-slot.is-full {
+  border: 0;
+  background: var(--g);
+  box-shadow: 0 0.22rem 0 var(--gd);
+}
+.rb-slot.is-active {
+  transform: translateY(-0.3rem) scale(1.08);
+  box-shadow: 0 0.22rem 0 var(--gd), 0 0 0 0.22rem #ffd23d;
+}
+.rb-slot.is-bad {
+  background: #e8503a;
+  box-shadow: 0 0.22rem 0 #b5331f;
+  animation: soft-shake 0.4s 2;
+}
+.rb-slot b {
+  position: absolute;
+  right: -0.4rem;
+  top: -0.5rem;
+  padding: 0.05rem 0.3rem;
+  border-radius: 0.7rem;
+  background: #ffd23d;
+  font: 800 0.85rem/1.2 var(--font-head);
+  color: #5a3d00;
+}
+.rb-keys,
+.rb-acts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+.rb-key {
+  display: grid;
+  place-items: center;
+  width: 4.3rem;
+  height: 4.1rem;
+  border: 0;
+  border-radius: 1.3rem;
+  background: #fff;
+  box-shadow: 0 0.32rem 0 var(--line-2);
+  color: var(--gd);
+}
+.rb-key.is-down,
+.rb-rep.is-down,
+.rb-run.is-down,
+.rb-clear.is-down {
+  transform: translateY(0.2rem);
+}
+.rb-rep {
+  width: 4rem;
+  height: 3.7rem;
+  border: 0;
+  border-radius: 1.2rem;
+  background: #ffd23d;
+  box-shadow: 0 0.3rem 0 #d9a300;
+  font: 800 1.5rem/1 var(--font-head);
+  color: #5a3d00;
+}
+.rb-run {
+  display: grid;
+  place-items: center;
+  width: 6.4rem;
+  height: 4.2rem;
+  border: 0;
+  border-radius: 2.1rem;
+  background: var(--green, #3bc46b);
+  box-shadow: 0 0.35rem 0 #23904a;
+  color: #fff;
+}
+.rb-run:disabled {
+  opacity: 0.5;
+}
+.rb-clear {
+  display: grid;
+  place-items: center;
+  width: 3.3rem;
+  height: 3.3rem;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0.25rem 0 var(--line-2);
+  color: var(--ink-soft);
+}
+.rb-clear:disabled {
+  opacity: 0.35;
+}
+.rb .is-glow {
+  animation: glow 1.1s ease-in-out infinite;
+}

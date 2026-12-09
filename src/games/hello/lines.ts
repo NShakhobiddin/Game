@@ -1,0 +1,23 @@
+/** "Salom, dunyo!" gaplari. */
+export const lines: Record<string, string> = {
+  'gr.meet': '{l} salom – «{r}»!',
+  'gr.ask': '«{r}» – qaysi tilda salom?',
+  'gr.ask2': '{l} qanday salom beriladi?',
+  'gr.ok': 'Ha! «{r}» – {l} salom.',
+  'gr.no': 'Bu – {l} salom: «{r}».',
+  'gr.done': 'Zoʻr! Sen yangi tillarda salom berishni oʻrganding.',
+  'w.pick': 'Qaysi mavzuni oʻrganamiz?',
+  'w.learn': '{u} {l} – «{r}».',
+  'w.find': '«{r}» – qaysi biri?',
+  'w.rev': 'Bu {l} qanday aytiladi?',
+  'w.ok': 'Ha! «{r}» – {u}.',
+  'w.no': 'Bu – {u}. Yana qarab koʻr.',
+  'w.done': 'Barakalla! Bugun {n} ta yangi soʻz oʻrganding.',
+  'so.ask': '{l}da qaysi hayvon «{r}» deydi?',
+  'so.ok': 'Ha! {l}da {a} «{r}» deydi. Bizda – «{u}».',
+  'so.done': 'Qiziq-a? Hayvonlar har tilda boshqacha «gapiradi»!',
+  'n.ask': '{l} sanaymiz! Sonlarni tartib bilan bos.',
+  'n.step': '{d} – «{r}».',
+  'n.quiz': '«{r}» – qaysi son?',
+  'n.done': 'Zoʻr! Sen {l} {n} gacha sanay olasan.',
+};

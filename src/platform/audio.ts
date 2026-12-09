@@ -17,6 +17,10 @@ export function setSoundOn(v: boolean): void {
   if (!v) stopVoice();
 }
 
+export function isSoundOn(): boolean {
+  return soundOn;
+}
+
 /** Audio kontekst (birinchi teginishdan keyin ishga tushadi). */
 export function audioCtx(): Ctx | null {
   if (ctx) return ctx;

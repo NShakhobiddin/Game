@@ -1,0 +1,162 @@
+/* Tillar oroli */
+.he-wrap {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  padding: 0.4rem 1rem 0.6rem;
+}
+.he-word {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  min-width: 11rem;
+  max-width: 100%;
+  padding: 0.6rem 3.6rem 0.6rem 1.4rem;
+  border-radius: 1.8rem;
+  background: #fff;
+  box-shadow: 0 0.35rem 0 var(--line-2), inset 0 0 0 0.22rem var(--c);
+}
+.he-word b {
+  font: 800 2rem/1.15 var(--font-head), system-ui, sans-serif;
+  color: var(--ink);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.he-word--big b {
+  font-size: 2.5rem;
+}
+.he-word i {
+  font: 800 1.2rem/1.1 var(--font-text);
+  font-style: normal;
+  color: var(--ink-soft);
+}
+.he-spk {
+  position: absolute;
+  right: 0.45rem;
+  top: 50%;
+  width: 2.9rem;
+  height: 2.9rem;
+  margin-top: -1.45rem;
+  padding: 0.45rem;
+  border: 0;
+  border-radius: 50%;
+  background: #eef6fb;
+}
+.he-spk.is-down {
+  transform: scale(0.92);
+}
+/* Karnay tugmasi yo'q bo'lsa, yozuv markazda turadi */
+.he-word:not(:has(.he-spk)) {
+  padding-right: 1.4rem;
+}
+.he-kid {
+  position: relative;
+  width: 8.5rem;
+  height: 8.5rem;
+}
+.he-kid__hand {
+  position: absolute;
+  right: -1.6rem;
+  top: 0.4rem;
+  width: 3.6rem;
+  height: 3.6rem;
+  animation: wiggle 0.9s ease-in-out infinite;
+  transform-origin: 30% 90%;
+}
+.he-ask {
+  padding: 0.35rem 1.2rem;
+  border-radius: 2rem;
+  background: var(--c, var(--g));
+  color: #fff;
+  font: 800 1.35rem/1.1 var(--font-head);
+}
+.he-opt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  width: 100%;
+}
+.he-opt b {
+  font: 800 1.55rem/1.15 var(--font-head), system-ui, sans-serif;
+  color: var(--c, var(--ink));
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+.he-opt i {
+  font: 800 1rem/1.1 var(--font-text);
+  font-style: normal;
+  color: var(--ink-soft);
+}
+.he-hellos .choice {
+  min-height: 5.6rem;
+  padding: 0.6rem 0.4rem;
+}
+.he-big {
+  width: 9.5rem;
+  height: 9.5rem;
+  display: grid;
+  place-items: center;
+  filter: drop-shadow(0 0.6rem 0.7rem var(--shadow));
+}
+.he-big--q {
+  width: 8rem;
+  height: 8rem;
+}
+.he-swatch {
+  display: block;
+  width: 84%;
+  aspect-ratio: 1;
+  border-radius: 46% 54% 50% 50% / 52% 46% 54% 48%;
+  box-shadow: inset 0 0 0 0.2rem rgba(0, 0, 0, 0.12), inset 0 -0.6rem 0 rgba(0, 0, 0, 0.1);
+}
+.he-digit {
+  display: grid;
+  place-items: center;
+  width: 86%;
+  aspect-ratio: 1;
+  border-radius: 28%;
+  background: #fff;
+  box-shadow: inset 0 0 0 0.22rem var(--g), 0 0.3rem 0 var(--line-2);
+  font: 800 3rem/1 var(--font-head);
+  color: var(--gd);
+}
+.he-big .he-digit {
+  font-size: 5.6rem;
+}
+.choice .he-digit {
+  box-shadow: none;
+  background: transparent;
+}
+.he-nums .choice {
+  min-height: 5.4rem;
+}
+.he-nums .choice__label {
+  font-size: 2.7rem;
+  color: var(--gd);
+}
+.he-count__say {
+  display: grid;
+  place-items: center;
+  min-height: 6.5rem;
+}
+.he-count.order {
+  position: relative;
+  inset: auto;
+  flex: none;
+  width: 100%;
+  padding: 0;
+}
+.he-count .choice {
+  min-height: 4.3rem;
+}
+.he-count .choice__label {
+  font-size: 2.2rem;
+  color: var(--gd);
+}

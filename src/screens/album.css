@@ -1,4 +1,5 @@
 .album {
+  background: linear-gradient(180deg, #fff, var(--foam) 55%); /* eski WebView uchun */
   background: linear-gradient(180deg, color-mix(in srgb, var(--g) 26%, #fff), var(--foam) 55%);
 }
 .album__top {
@@ -170,7 +171,9 @@
   min-height: 4.4rem;
   padding: 0 1rem;
   border-radius: 1.4rem;
+  background: #fff; /* eski WebView uchun */
   background: color-mix(in srgb, var(--g) 16%, #fff);
+  box-shadow: 0 0.3rem 0 var(--g); /* eski WebView uchun */
   box-shadow: 0 0.3rem 0 color-mix(in srgb, var(--g) 50%, #fff);
   font: 800 1.05rem/1.1 var(--font-head);
   text-align: left;

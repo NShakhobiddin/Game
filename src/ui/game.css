@@ -1,4 +1,5 @@
 .game {
+  background: linear-gradient(180deg, #fff 0%, var(--sea-light) 46%); /* eski WebView uchun */
   background: linear-gradient(180deg, color-mix(in srgb, var(--g) 22%, #fff) 0%, var(--sea-light) 46%);
 }
 .game__top {

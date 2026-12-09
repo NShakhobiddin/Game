@@ -298,7 +298,9 @@ export function HintHand(p: { from: () => HintTarget; to?: () => HintTarget; del
     <div ref={host} class="no-touch" style={{ position: 'absolute', inset: 0, zIndex: 60 }} data-hint={pos ? '1' : '0'}>
       {pos && !pos.b && (
         <>
-          <div class="hint-ring" style={{ transform: `translate(${pos.a.x}px, ${pos.a.y}px)` }} />
+          <div style={{ position: 'absolute', left: 0, top: 0, transform: `translate(${pos.a.x}px, ${pos.a.y}px)` }}>
+            <div class="hint-ring" />
+          </div>
           <div style={{ position: 'absolute', left: 0, top: 0, transform: `translate(${pos.a.x}px, ${pos.a.y}px)` }}>
             <div class="hint-hand hint-hand--tap">{HAND}</div>
           </div>

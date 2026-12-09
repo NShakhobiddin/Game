@@ -1,0 +1,110 @@
+/* Tarix oroli */
+.ti-wrap {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.4rem 1rem 0.6rem;
+}
+.ti-era {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 1.3rem 0.4rem 0.5rem;
+  border-radius: 2.4rem;
+  background: #fff;
+  box-shadow: 0 0.35rem 0 var(--gd), 0 0 0 0.22rem var(--g);
+  font: 800 1.45rem/1.1 var(--font-head);
+  color: var(--gd);
+}
+.ti-era .pic {
+  width: 4.2rem !important;
+  height: 4.2rem !important;
+}
+.ti-sum {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem 0.7rem;
+  width: 100%;
+  padding: 0.9rem 0.6rem 0.6rem;
+  border-radius: 1.6rem;
+  background: #fbf1dc;
+  box-shadow: inset 0 0 0 0.18rem #e7cf9c;
+}
+.ti-sum i {
+  font: 800 2.4rem/1 var(--font-head);
+  font-style: normal;
+  color: var(--gd);
+}
+.ti-camels {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.15rem;
+  max-width: 44%;
+}
+.ti-camels--wide {
+  max-width: 100%;
+}
+.ti-camels span {
+  width: 3.1rem;
+  height: 3.1rem;
+  transition: opacity 0.3s;
+}
+.ti-camels span.is-gone {
+  opacity: 0.28;
+  filter: grayscale(1);
+}
+.ti-sum__text {
+  flex-basis: 100%;
+  font: 800 2rem/1.1 var(--font-head);
+  color: var(--ink);
+  text-align: center;
+}
+.ti-nums .choice {
+  min-height: 5.4rem;
+}
+.ti-nums .choice__label {
+  font-size: 2.7rem;
+  color: var(--gd);
+}
+.ti-sky {
+  position: relative;
+  width: 100%;
+  flex: 1;
+  min-height: 11rem;
+  max-height: 19rem;
+  border-radius: 1.6rem;
+  background: linear-gradient(180deg, #0b1030, #2a3a8a);
+  overflow: hidden;
+}
+.ti-sky span {
+  position: absolute;
+  width: 3rem;
+  height: 3rem;
+}
+.ti-sky span .pic {
+  animation: glow 2.2s ease-in-out infinite;
+  animation-delay: inherit;
+}
+.ti-bobo__pics {
+  display: flex;
+  gap: 0.4rem;
+}
+.ti-bobo__pics .pic {
+  width: 7rem !important;
+  height: 7rem !important;
+}
+.ti-bobo__card {
+  padding: 1rem 1.2rem;
+  border-radius: 1.6rem;
+  background: #fff;
+  box-shadow: 0 0.35rem 0 var(--line-2);
+  font: 800 1.35rem/1.3 var(--font-head);
+  text-align: center;
+}

@@ -3,7 +3,9 @@ import { route, go } from '@/core/router';
 import { enterProfile, nextJourneyGame, openGame, startSession, toMap } from '@/core/session';
 import * as S from '@/core/state';
 import { loadVoiceManifest, setSoundOn } from '@/platform/audio';
-import { BASE } from '@/platform/env';
+import { BASE, QUERY } from '@/platform/env';
+import { GAME_IDS, type GameId } from '@/content/games';
+import type { Level } from '@/core/types';
 import { tg } from '@/platform/telegram';
 import { GameShell } from '@/ui/game';
 import { Hudhud } from '@/ui/Hudhud';
@@ -27,10 +29,35 @@ async function boot(): Promise<void> {
   tg.settingsButton(() => {
     if (S.meta.value.profiles.length && route.value.name !== 'parent') go({ name: 'gate', then: 'parent' });
   });
+  if (demoStart()) return;
   const list = S.meta.value.profiles;
   if (!list.length) go({ name: 'welcome' });
   else if (list.length === 1) enterProfile(list[0]!.id);
   else go({ name: 'who' });
+}
+
+/**
+ * Sinov uchun tezkor kirish: ?demo=<yosh>&game=<o'yin>&lvl=<0..2>&st=<kartalar>.
+ * Profil yaratadi (bo'lmasa) va o'yinni to'g'ridan-to'g'ri ochadi. Avtomatik sinovlar shundan foydalanadi.
+ */
+function demoStart(): boolean {
+  if (!QUERY.has('demo')) return false;
+  if (!S.meta.value.profiles.length) {
+    const age = Math.min(8, Math.max(4, Number(QUERY.get('demo')) || 5));
+    S.createProfile({ name: 'Sinov', age, avatar: 'fe:lion' }, 0);
+    S.saveInterests([], []);
+  }
+  const first = S.meta.value.profiles[0];
+  if (!first) return false;
+  enterProfile(first.id);
+  for (const id of (QUERY.get('st') ?? '').split(',').filter(Boolean)) S.award(id);
+  const game = QUERY.get('game') as GameId | null;
+  if (game && (GAME_IDS as readonly string[]).includes(game)) {
+    const lvl = QUERY.get('lvl');
+    if (lvl !== null) S.setGameState(game, { ...S.gameState(game), lvl: Math.min(2, Math.max(0, Number(lvl) || 0)) as Level });
+    openGame(game, false);
+  }
+  return true;
 }
 
 export function App() {

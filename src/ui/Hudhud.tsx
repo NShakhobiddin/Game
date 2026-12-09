@@ -88,7 +88,7 @@ export function Bubble(p: { text: string; mood?: Mood; children?: ComponentChild
         <Hudhud mood={p.mood ?? 'talk'} />
       </div>
       <div class="bubble__box">
-        <div class="bubble__text" key={p.text} data-testid="say" data-line={p.id}>
+        <div class={`bubble__text ${p.text.length > 68 ? 'is-xlong' : p.text.length > 46 ? 'is-long' : ''}`} key={p.text} data-testid="say" data-line={p.id}>
           {p.text}
           {p.children}
         </div>

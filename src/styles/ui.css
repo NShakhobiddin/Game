@@ -250,6 +250,13 @@
   overflow: hidden;
   animation: bubble-pop 0.25s ease-out both;
 }
+.bubble__text.is-long {
+  font-size: 1.22rem;
+}
+.bubble__text.is-xlong {
+  font-size: 1.08rem;
+  -webkit-line-clamp: 4;
+}
 @keyframes bubble-pop {
   from {
     opacity: 0;

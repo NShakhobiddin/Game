@@ -1,0 +1,324 @@
+/* Umumiy o'yin mexanikalari */
+
+.choice__pic {
+  display: block;
+  width: 5.2rem;
+  height: 5.2rem;
+  max-width: 100%;
+}
+.choices--3 .choice__pic {
+  width: 4.4rem;
+  height: 4.4rem;
+}
+.choices--4 .choice__pic,
+.choices--sm .choice__pic {
+  width: 3.5rem;
+  height: 3.5rem;
+}
+.choices--4 {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+}
+.choices--sm .choice {
+  min-height: 5rem;
+  padding: 0.4rem;
+  font-size: 1.05rem;
+}
+.choices--4 .choice {
+  min-height: 4.8rem;
+  padding: 0.35rem;
+  border-radius: 1.2rem;
+  font-size: 1rem;
+}
+.choice__label {
+  display: block;
+  line-height: 1.1;
+}
+.choice.is-used {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.6);
+}
+.choice.is-shake {
+  animation: soft-shake 0.4s ease-in-out;
+}
+
+/* Tartiblash */
+.order {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.1rem;
+  padding: 0.6rem 1rem;
+}
+.order__track {
+  display: flex;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.6rem;
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: inset 0 0 0 0.16rem var(--line);
+}
+.order__slot {
+  position: relative;
+  flex: 1;
+  max-width: 5rem;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  border: 0.18rem dashed var(--line-2);
+  background: #fff;
+}
+.order__slot i {
+  font: 800 1.4rem/1 var(--font-head);
+  font-style: normal;
+  color: var(--line-2);
+}
+.order__slot.is-next {
+  border-color: var(--g, var(--sea));
+  border-style: solid;
+}
+.order__slot.is-next i {
+  color: var(--g, var(--sea));
+}
+.order__slot.is-full {
+  border: 0;
+  background: #dff7ea;
+  box-shadow: inset 0 0 0 0.18rem var(--green);
+}
+.order__in {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 82%;
+  height: 82%;
+  font: 800 1.5rem/1 var(--font-head);
+}
+
+/* Juftliklar */
+.pairs {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-content: center;
+  gap: 0.8rem;
+  padding: 0.6rem 1rem;
+}
+.pairs--3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.pairs--4 {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.55rem;
+}
+.pcard {
+  position: relative;
+  aspect-ratio: 1 / 1.08;
+  max-height: 9.5rem;
+  width: 100%;
+  justify-self: center;
+  border-radius: 1.4rem;
+  perspective: 40rem;
+}
+.pairs--2 .pcard {
+  max-width: 9.5rem;
+}
+.pcard__back,
+.pcard__face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  padding: 0.5rem;
+  border-radius: inherit;
+  backface-visibility: hidden;
+  transition: transform 0.32s cubic-bezier(0.3, 1.2, 0.5, 1);
+}
+.pcard__back {
+  background: var(--g, var(--sea));
+  box-shadow: 0 0.4rem 0 var(--gd, var(--sea-deep)), 0 0.7rem 1rem var(--shadow);
+  color: rgba(255, 255, 255, 0.85);
+}
+.pcard__back i {
+  font: 800 2.6rem/1 var(--font-head);
+  font-style: normal;
+}
+.pcard__back .pic {
+  width: 55%;
+  height: 55%;
+  opacity: 0.9;
+}
+.pcard__face {
+  background: #fff;
+  box-shadow: 0 0.4rem 0 var(--line-2), 0 0.7rem 1rem var(--shadow);
+  transform: rotateY(180deg);
+}
+.pcard.is-up .pcard__back {
+  transform: rotateY(-180deg);
+}
+.pcard.is-up .pcard__face {
+  transform: none;
+}
+.pcard.is-open .pcard__face {
+  box-shadow: 0 0.4rem 0 var(--sun-dark), 0 0 0 0.25rem var(--sun);
+}
+.pcard.is-found .pcard__face {
+  background: #dff7ea;
+  box-shadow: 0 0.4rem 0 var(--green), 0 0 0 0.22rem var(--green);
+}
+.pcard.is-bad .pcard__face {
+  animation: soft-shake 0.4s ease-in-out;
+}
+.pcard__pic {
+  display: block;
+  width: 68%;
+  aspect-ratio: 1;
+}
+.pcard__label {
+  font: 800 1.05rem/1.05 var(--font-head);
+  text-align: center;
+}
+.pairs--sm .pcard__label,
+.pairs--4 .pcard__label {
+  font-size: 0.85rem;
+}
+
+/* Saralash */
+.sorter {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0.4rem 1rem 0.6rem;
+  gap: 0.6rem;
+}
+.sorter__bins {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+.sorter__bins--3 {
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.6rem;
+}
+.bin {
+  --bin: var(--g, var(--sea));
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  min-height: 9rem;
+  padding: 0.6rem 0.4rem 0.5rem;
+  border-radius: 1.6rem;
+  background: color-mix(in srgb, var(--bin) 16%, #fff);
+  box-shadow: inset 0 0 0 0.22rem var(--bin), 0 0.4rem 0 color-mix(in srgb, var(--bin) 70%, #000);
+  transition: transform 0.15s;
+}
+.sorter__bins--4 .bin {
+  min-height: 7.2rem;
+}
+.bin.is-open {
+  transform: scale(1.02);
+}
+.bin.is-glow {
+  box-shadow: inset 0 0 0 0.22rem var(--sun), 0 0.4rem 0 var(--sun-dark), 0 0 0 0.3rem var(--sun);
+  animation: glow 0.9s ease-in-out infinite;
+}
+.bin__pic {
+  width: 4.2rem;
+  height: 4.2rem;
+}
+.sorter__bins--3 .bin__pic,
+.sorter__bins--4 .bin__pic {
+  width: 3.3rem;
+  height: 3.3rem;
+}
+.bin__label {
+  font: 800 1.1rem/1.1 var(--font-head);
+  text-align: center;
+}
+.sorter__bins--3 .bin__label {
+  font-size: 0.95rem;
+}
+.bin__got {
+  display: flex;
+  justify-content: center;
+  gap: 0.15rem;
+  min-height: 1.9rem;
+}
+.bin__got span {
+  width: 1.9rem;
+  height: 1.9rem;
+}
+.sorter__tray {
+  flex: 1;
+  min-height: 8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sorter__item {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 8.4rem;
+  padding: 0.6rem 0.6rem 0.4rem;
+  border-radius: 1.6rem;
+  background: #fff;
+  box-shadow: 0 0.4rem 0 var(--line-2), 0 0.8rem 1.2rem var(--shadow);
+}
+.sorter__item .pic {
+  width: 6rem;
+  height: 6rem;
+}
+.sorter__name {
+  font: 800 1.15rem/1.1 var(--font-head);
+  text-align: center;
+}
+
+/* Tanishtirish kartasi */
+.meet {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 0.6rem 1.2rem;
+}
+.meet__pic {
+  width: 12rem;
+  height: 12rem;
+  max-height: 46%;
+  filter: drop-shadow(0 0.7rem 0.8rem var(--shadow));
+}
+.meet__pic .pic {
+  object-fit: contain;
+}
+.meet__name {
+  padding: 0.35rem 1.3rem;
+  border-radius: 2rem;
+  background: #fff;
+  box-shadow: 0 0.3rem 0 var(--line-2);
+  font: 800 1.7rem/1.1 var(--font-head);
+  color: var(--gd, var(--ink));
+  text-align: center;
+}
+.meet__sub {
+  font: 800 1.2rem/1.2 var(--font-text);
+  color: var(--ink-soft);
+  text-align: center;
+}

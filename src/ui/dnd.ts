@@ -17,6 +17,8 @@ export interface DnDOptions {
   /** Nishonga "yopishish" masofasi (px). Standart: 56. */
   snap?: number;
   onPick?: (item: string | null) => void;
+  /** Berilsa, element faqat shu shartga mos nishonlarga yopishadi (xatosiz yig'ish uchun). */
+  accepts?: (item: string, target: string) => boolean;
 }
 
 interface Offset {
@@ -81,6 +83,7 @@ export function useDnD(opts: DnDOptions): DnD {
       for (const [tid, t] of s.targets) {
         const r = t.getBoundingClientRect();
         if (!r.width) continue;
+        if (o.current.accepts && !o.current.accepts(id, tid)) continue;
         const dx = Math.max(r.left - c.x, 0, c.x - r.right);
         const dy = Math.max(r.top - c.y, 0, c.y - r.bottom);
         const d = Math.hypot(dx, dy);
@@ -133,7 +136,21 @@ export function useDnD(opts: DnDOptions): DnD {
       }
     };
 
-    const item = (id: string) => ({
+    // Har bir id uchun xossalar bir marta yaratiladi: aks holda har chizishda ref qayta chaqirilib, joylashuv yo'qolardi
+    const itemCache = new Map<string, Record<string, unknown>>();
+    const targetCache = new Map<string, Record<string, unknown>>();
+    const item = (id: string) => {
+      let v = itemCache.get(id);
+      if (!v) itemCache.set(id, (v = makeItem(id)));
+      return v;
+    };
+    const target = (id: string) => {
+      let v = targetCache.get(id);
+      if (!v) targetCache.set(id, (v = makeTarget(id)));
+      return v;
+    };
+
+    const makeItem = (id: string) => ({
       ref: (el: HTMLElement | null) => {
         if (el) {
           s.items.set(id, el);
@@ -216,7 +233,7 @@ export function useDnD(opts: DnDOptions): DnD {
       if (x !== f.x || y !== f.y) glide(id, { x, y });
     };
 
-    const target = (id: string) => ({
+    const makeTarget = (id: string) => ({
       ref: (el: HTMLElement | null) => {
         if (el) s.targets.set(id, el);
         else s.targets.delete(id);

@@ -37,7 +37,7 @@ async function boot(): Promise<void> {
 }
 
 /**
- * Sinov uchun tezkor kirish: ?demo=<yosh>&game=<o'yin>&lvl=<0..2>&st=<kartalar>.
+ * Sinov uchun tezkor kirish: ?demo=<yosh>&game=<o'yin>&lvl=<0..2>&st=<kartalar>&screen=<sleep|bedtime|done|break|who>.
  * Profil yaratadi (bo'lmasa) va o'yinni to'g'ridan-to'g'ri ochadi. Avtomatik sinovlar shundan foydalanadi.
  */
 function demoStart(): boolean {
@@ -51,6 +51,10 @@ function demoStart(): boolean {
   if (!first) return false;
   enterProfile(first.id);
   for (const id of (QUERY.get('st') ?? '').split(',').filter(Boolean)) S.award(id);
+  const screen = QUERY.get('screen');
+  if (screen === 'sleep' || screen === 'bedtime' || screen === 'done') go({ name: 'sleep', why: screen === 'sleep' ? 'limit' : screen });
+  else if (screen === 'break') go({ name: 'break' });
+  else if (screen === 'who') go({ name: 'who' });
   const game = QUERY.get('game') as GameId | null;
   if (game && (GAME_IDS as readonly string[]).includes(game)) {
     const lvl = QUERY.get('lvl');

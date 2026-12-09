@@ -19,7 +19,7 @@ export const lines: Record<string, string> = {
   'bobo.intro': 'Bu topshiriq haqiqiy hayotda bajariladi!',
   'bobo.q1': 'Bobong yoki buvingdan soʻra: ular bolaligida qanday oʻyin oʻynagan?',
   'bobo.q2': 'Bobong yoki buvingdan soʻra: ular maktabga qanday borgan?',
-  'bobo.q3': 'Bobong yoki buvingdan soʻra: bolaligida eng yaxshi koʻrgan taomi nima edi?',
+  'bobo.q3': 'Bobong yoki buvingdan soʻra: bolaligida qaysi taomni yaxshi koʻrgan?',
   'bobo.thanks': 'Zoʻr! Javobini keyin menga ham aytib berasan.',
 };
 for (const e of ERAS) lines[`when.${e.id}`] = e.when;

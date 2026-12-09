@@ -534,7 +534,7 @@ Telegram'ning ichki brauzerini bu muhitda ishga tushirib bo'lmaydi, shuning uchu
 1. `/mybots` → bot → **Bot Settings** → **Configure Mini App** → yoqish va URL kiritish: `https://nshakhobiddin.github.io/Game/`.
 2. **Menu Button**: matni "O'ynash", URL yuqoridagi bilan bir xil.
 3. `/setdescription`: "4–8 yoshli bolalar uchun bilim o'yinlari. Pastdagi 'O'ynash' tugmasini bosing."
-4. `/setabouttext`, `/setuserpic` (Hudhud rasmi), `/setprivacy` (maxfiylik siyosati havolasi).
+4. `/setabouttext`, `/setuserpic` (Hudhud rasmi), **Edit Bot → Edit Privacy Policy** (maxfiylik siyosati havolasi).
 5. Ixtiyoriy: `/newapp` buyrug'i bilan `t.me/<bot>/<app>` ko'rinishidagi to'g'ridan-to'g'ri havola yaratish.
 
 > Server bo'lmagani uchun bot yozilgan xabarlarga javob bermaydi. Foydalanuvchi ilovani profildagi **"Open"** tugmasi yoki menyu tugmasi orqali ochadi.
@@ -581,3 +581,53 @@ Har bir bosqich oxirida: commit, push, Pages'dagi yangilanish va buyurtmachiga q
 5. Rus tilidagi interfeys.
 6. Telegram Stars obunasi.
 7. Bog'cha rejimi (katta ekran).
+
+---
+
+## 21. Amalga oshirish holati (v1.0, 2026-yil 9-dekabr)
+
+### 21.1. Bosqichlar
+
+| Bosqich | Holat | Izoh |
+|---|---|---|
+| M0. Asos | ✅ Tayyor | Loyiha, Telegram o'rami, saqlash, router, dizayn tizimi, statistika, CI |
+| M1. Ilova qobig'i | ✅ Tayyor | Ro'yxatdan o'tish, 4 tagacha profil, xarita, Bugungi sayohat, albom, darvoza, ota-ona oynasi (10 blok), vaqt nazorati |
+| M2–M4. 12 ta o'yin | ✅ Tayyor | Har biri 3 bosqichda; 138 ta stiker; 451 ta gap |
+| M5. Grafika | ⏸ Qisman | AI rasmlar yaratilmadi (kompyuter ulanmagan). O'rniga Fluent Emoji va o'z vektor rasmlarimiz. Reja: `docs/rasm-promptlari.md`, `assets/manifest.json` |
+| M6. Reliz | ⏳ Buyurtmachida | Pages'ni yoqish va BotFather: `docs/botfather-sozlash.md`. Telefonda tekshirish: `docs/qolda-tekshirish.md` |
+
+**Sinovlar:** 62 ta birlik testi va 44 ta brauzer sinovi: 12 o'yin × 3 bosqichda oxirigacha o'ynash, raketa viktorinasi va qobiqning 7 ta sinovi (birinchi ochilish va saqlanish, albom, darvoza va uning qulflanishi, ota-ona oynasi, ma'lumotni o'chirish, vaqt tugashi, maxfiylik sahifasi). **Hajm:** birinchi ochilish 32 KB JS + 7 KB CSS (gzip), eng katta o'yin bo'lagi 11 KB, butun ilova 1,1 MB (chegara 6 MB).
+
+### 21.2. TZdan farqlar va sabablari
+
+| Joy | TZda | Amalda | Sabab |
+|---|---|---|---|
+| Grafika (13-bo'lim) | Qahramonlar, orollar, mashinalar, dinozavrlar AI bilan | Hammasi vektor: Fluent Emoji (MIT) va `art/*.mjs` skriptlari chizgan rasmlar | Chrome'ga kirish yo'q edi. Vektor yengil va bir xil uslubda |
+| Boshqaruv (barcha o'yinlar) | Ko'p joyda sudrash | Asosan **bosish**: narsani tanla, keyin joyini bos. Sudrash faqat rentgen oynasi va qum tozalashda | Tadqiqot: 4–5 yoshda sudrash eng ko'p xato beradigan harakat |
+| Yangi bilim miqdori | Cheklanmagan | Bir raundda ko'pi bilan 2 ta yangi stiker | Tadqiqot: kichik bolada yangi ma'lumot yuklamasi cheklangan |
+| Xato javob | "Yumshoq xato" | Xato variant xiralashadi, xatolardan keyin to'g'risi yonadi; jazo va ball ayirish yo'q | Tadqiqot: xatoda uyaltirmaslik, yo'l ko'rsatish |
+| O4. Paleontolog | 5 ta alohida rejim | Bitta uzluksiz sayohat: qazish → yig'ish → jonlantirish → solishtirish → nima yeydi | Bola uchun bitta hikoya tushunarliroq; har safar navbatdagi dinozavr chiqadi |
+| O4. Yig'ish | Suyaklarni sudrash | Oson: bosilsa joyiga tushadi. O'rta va Qiyin: bo'lakni tanlab, joyini bosish | Yuqoridagi boshqaruv qoidasi |
+| O5. Sakrash | Har sakrashda "Sakradim" tugmasi | Hudhud o'zi 10 gacha sanaydi, bola telefonni qo'yib sakraydi | Qo'lda telefon bilan sakrash xavfli va noqulay |
+| O5. Erkin kashf | Alohida rejim | "Rentgen oynasi" rejimiga birlashtirilgan | Ikki rejim bir xil ekran edi |
+| O6. 102 | "politsiya" | "militsiya" | Kundalik so'z; tekshiruv ro'yxatida savol sifatida turibdi |
+| O7. Mashina nomi | "betonaralashtirgich" | "Betonqorgich" | Gap pufagiga sig'ishi uchun; tekshiruv ro'yxatida |
+| O7. Mashina harakati | Richag sudrash, bosib turish | Katta ish tugmasini bir necha marta bosish, har bosishda mashina harakatlanadi | Boshqaruv qoidasi |
+| O3. Xorijiy ovoz | Piper TTS fayllari | Qurilmaning o'z ovozi (`speechSynthesis`); bo'lmasa so'z yozuv va o'zbekcha o'qilishi bilan chiqadi | Ovoz modellari turgan sayt bu muhitda yopiq |
+| O10. "Kim bu ovoz?" | CC0 ovoz topilsa | Yashirilgan | Litsenziyasi toza yozuvlar yuklab olinmadi (19-bo'lim, 7-xavf) |
+| 12-bo'lim, CSV | `id; matn; izoh` | `oyin, id, matn, belgilar` → `voice/gaplar.csv` | Aktyor uchun o'yin bo'yicha guruhlash qulayroq |
+| 14-bo'lim, hajm | Birinchi yuklanish ≤ 1,5 MB | 6 MB umumiy chegara, amalda 1,1 MB | Rasmlar vektor bo'lgani uchun ancha yengil chiqdi |
+
+### 21.3. Tadqiqotdan olingan va ilovaga kiritilgan qoidalar
+To'liq hisobot: `reports/Bolalar ilovalari bozori va dizayni.md`.
+1. **Avval bosish, keyin sudrash.** Barcha nishonlar katta (kamida 64 px), oralari keng.
+2. **Bir ekranda bitta ish.** Har bir ekranda bitta savol va bitta asosiy tugma.
+3. **Bo'sh turganda yordam.** Bola bir necha soniya hech narsa qilmasa, ko'rsatuvchi qo'l chiqadi.
+4. **Xatoda yo'l ko'rsatish.** "Noto'g'ri" degan gap yo'q: xato variant xiralashadi, Hudhud esa nimaga qarash kerakligini aytadi.
+5. **Maqtov aniq.** "Barakalla" emas, faktni takrorlaydigan gap: "To'g'ri! Kit havodan nafas oladi."
+6. **Bosim yo'q.** Vaqt sanagichi, hayot (jon) va reyting yo'q. Mukofot faqat bilim stikeri.
+7. **Faqat rangga tayanmaslik.** Har bir belgi shakl yoki yozuv bilan ham beriladi.
+8. **Ekrandan hayotga.** Har bir stikerda ota-ona uchun "kechki savol", o'yinlarda real topshiriqlar (sakrash, qo'l yuvish, bobodan so'rash).
+9. **Ota-ona nazorati.** Kunlik chegara (standart 20 daqiqa), uyqu vaqti, harakat tanaffusi, ko'paytirish jadvali bilan darvoza.
+10. **Hech qanday qorong'i usul yo'q.** Reklama, xarid, "yana bir marta" deb ushlab turish, kunlik majburiy kirish yo'q.
+

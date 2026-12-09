@@ -15,7 +15,7 @@
     "lines:export": "node scripts/export-lines.mjs",
     "size": "node scripts/check-size.mjs",
     "predev": "node scripts/build-icons.mjs && node scripts/build-art.mjs",
-    "prebuild": "node scripts/build-icons.mjs && node scripts/build-art.mjs",
+    "prebuild": "node scripts/build-icons.mjs && node scripts/build-art.mjs && node scripts/build-notices.mjs",
     "pree2e": "node scripts/build-icons.mjs && node scripts/build-art.mjs"
   },
   "dependencies": {

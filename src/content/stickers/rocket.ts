@@ -14,7 +14,7 @@ const list: Sticker[] = [
     id: 'ro.mars', title: 'Mars', pic: pic('mars'),
     fact: 'Mars – qizil sayyora. Tuprogʻi zangdek qizgʻish.',
     more: 'Marsda Quyosh tizimidagi eng baland togʻ bor. Uning nomi Olimp.',
-    q: 'Mars qanday rangda?', a: 'Qizgʻish. Shuning uchun uni "qizil sayyora" deyishadi.', bridge: 'robot',
+    q: 'Mars qanday rangda?', a: 'Qizgʻish. Shuning uchun uni «qizil sayyora» deyishadi.', bridge: 'robot',
   },
   {
     id: 'ro.venera', title: 'Venera', pic: pic('venera'),

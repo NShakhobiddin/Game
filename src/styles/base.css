@@ -1,0 +1,221 @@
+/* Hudhud dizayn tizimi: ranglar, shrift, asosiy qoidalar */
+@import '@fontsource/baloo-2/latin-700.css';
+@import '@fontsource/baloo-2/latin-800.css';
+@import '@fontsource/nunito/latin-600.css';
+@import '@fontsource/nunito/latin-700.css';
+@import '@fontsource/nunito/latin-800.css';
+
+/*
+ * Nunito shriftida ʻ (U+02BB) va ʼ (U+02BC) belgilari juda keng chizilgan ("o ʻyin" bo'lib ko'rinadi).
+ * Shu ikki belgi Baloo 2 dan olinadi: matn to'g'ri imloda qoladi, ko'rinishi ham to'g'ri bo'ladi.
+ */
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../../node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2') format('woff2');
+  unicode-range: U+02BB-02BC;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../../node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2') format('woff2');
+  unicode-range: U+02BB-02BC;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 800;
+  src: url('../../node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2') format('woff2');
+  unicode-range: U+02BB-02BC;
+}
+
+:root {
+  --orange: #f5821f;
+  --orange-dark: #b4560a;
+  --feather: #ffb25b;
+  --belly: #ffe2b8;
+  --ink: #1b2440;
+  --ink-soft: #55607f;
+  --sea: #19a7b8;
+  --sea-deep: #0b6e7b;
+  --sea-light: #ddf4f6;
+  --foam: #f4fbfc;
+  --sun: #ffc844;
+  --sun-dark: #c98f0a;
+  --green: #3dbe7a;
+  --green-dark: #23935a;
+  --rose: #ff8a7a;
+  --white: #ffffff;
+  --line: #cdeaee;
+  --line-2: #a9d9df;
+  --shadow: rgba(11, 60, 75, 0.18);
+
+  --font-head: 'Baloo 2', 'Nunito', system-ui, sans-serif;
+  --font-text: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --sat: calc(var(--tg-safe-area-inset-top, env(safe-area-inset-top, 0px)) + var(--tg-content-safe-area-inset-top, 0px));
+  --sab: calc(var(--tg-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) + var(--tg-content-safe-area-inset-bottom, 0px));
+
+  --r-sm: 0.75rem;
+  --r-md: 1.25rem;
+  --r-lg: 1.75rem;
+  --tap: 4.4rem; /* eng kichik teginish nishoni: 360 px ekranda ham 64 px dan katta */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  /* Hamma o'lchamlar ekran eniga moslashadi: 390 px ekranda 1rem = 16px */
+  font-size: calc(min(100vw, 480px) / 390 * 16);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: var(--sea);
+}
+
+body {
+  font-family: var(--font-text);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+#app {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  background: var(--sea-deep);
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  height: 100%;
+  overflow: hidden;
+  background: var(--sea-light);
+  isolation: isolate;
+}
+
+.screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--sat);
+  padding-bottom: var(--sab);
+  animation: screen-in 0.28s ease-out both;
+}
+
+@keyframes screen-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-head);
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+img,
+svg {
+  display: block;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+input {
+  font: inherit;
+  color: inherit;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.scroll {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.no-touch {
+  pointer-events: none;
+}
+
+.landscape-note {
+  display: none;
+}
+@media (orientation: landscape) and (max-height: 480px) {
+  .landscape-note {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: var(--sea);
+    color: #fff;
+    font: 800 22px var(--font-head);
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

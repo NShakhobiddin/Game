@@ -1,0 +1,36 @@
+{
+  "name": "hudhud",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hudhud: 4-8 yoshli bolalar uchun bilim o'yinlari (Telegram Mini App)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "icons": "node scripts/build-icons.mjs",
+    "lines:export": "node scripts/export-lines.mjs",
+    "size": "node scripts/check-size.mjs",
+    "predev": "node scripts/build-icons.mjs",
+    "prebuild": "node scripts/build-icons.mjs",
+    "pree2e": "node scripts/build-icons.mjs"
+  },
+  "dependencies": {
+    "@preact/signals": "^2.11.4",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@fontsource/baloo-2": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "@iconify-json/fluent-emoji-flat": "^1.2.6",
+    "@playwright/test": "1.63.0",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

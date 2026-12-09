@@ -1,0 +1,778 @@
+/* ---------- Xush kelibsiz ---------- */
+.welcome {
+  background: linear-gradient(180deg, #7fd6e0 0%, var(--sea) 60%);
+}
+.welcome__sky {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.welcome__sun {
+  position: absolute;
+  top: 12%;
+  left: 50%;
+  width: 16rem;
+  height: 16rem;
+  margin-left: -8rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff4c2 0%, var(--sun) 55%, rgba(255, 200, 68, 0) 72%);
+  opacity: 0.9;
+}
+.welcome__bird {
+  position: relative;
+  width: 13rem;
+  margin-bottom: -1.2rem;
+  z-index: 1;
+}
+.welcome__panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 2.2rem 1.5rem 1.4rem;
+  background: #fff;
+  border-radius: 2.4rem 2.4rem 0 0;
+  margin-bottom: calc(var(--sab) * -1);
+  padding-bottom: calc(1.4rem + var(--sab));
+}
+.welcome__name {
+  font-size: 3.6rem;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+.welcome__tag {
+  font: 800 1.3rem var(--font-head);
+  color: var(--orange);
+  margin-top: -0.5rem;
+}
+.welcome__text {
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+  text-align: center;
+  margin: 0.4rem 0 0.9rem;
+  max-width: 19rem;
+}
+.welcome__link {
+  margin-top: 0.7rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+.tg-note {
+  position: absolute;
+  top: calc(var(--sat) + 0.5rem);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  padding: 0.3rem 0.9rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.85);
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+/* ---------- Shakl (ota-ona to'ldiradi) ---------- */
+.form {
+  background: var(--foam);
+}
+.form__head {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1.1rem 1.25rem 0.6rem;
+}
+.form__head h2 {
+  font-size: 1.9rem;
+}
+.form__body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding: 0.4rem 1.25rem 1rem;
+}
+.form__foot {
+  padding: 0.6rem 1.25rem 1.1rem;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.field > span {
+  font: 800 1.05rem var(--font-head);
+  color: var(--ink-soft);
+}
+.field small {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  line-height: 1.35;
+}
+.input {
+  width: 100%;
+  height: 3.6rem;
+  padding: 0 1.1rem;
+  border: 0.16rem solid var(--line-2);
+  border-radius: 1.1rem;
+  background: #fff;
+  font: 800 1.3rem var(--font-head);
+  outline: none;
+}
+.input:focus {
+  border-color: var(--sea);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.chip {
+  min-height: 3rem;
+  padding: 0 1rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: inset 0 0 0 0.14rem var(--line-2);
+  font: 800 1.05rem var(--font-head);
+  transition: background 0.15s, color 0.15s;
+}
+.chip--big {
+  flex: 1;
+  min-height: 3.6rem;
+  font-size: 1.5rem;
+}
+.chip.is-on {
+  background: var(--sea);
+  color: #fff;
+  box-shadow: 0 0.22rem 0 var(--sea-deep);
+}
+.avatars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+}
+.avatar {
+  aspect-ratio: 1;
+  padding: 0.6rem;
+  border-radius: 1.3rem;
+  background: #fff;
+  box-shadow: inset 0 0 0 0.14rem var(--line-2);
+  transition: transform 0.15s;
+}
+.avatar.is-on {
+  background: #fff4e6;
+  box-shadow: inset 0 0 0 0.25rem var(--orange);
+  transform: scale(1.05);
+}
+.tip {
+  display: flex;
+  gap: 0.9rem;
+  padding: 1rem;
+  border-radius: 1.3rem;
+  background: #fff;
+  box-shadow: inset 0 0 0 0.12rem var(--line);
+}
+.tip__n {
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: var(--sea);
+  color: #fff;
+  font: 800 1.3rem/2.4rem var(--font-head);
+  text-align: center;
+}
+.tip b {
+  font: 800 1.15rem var(--font-head);
+}
+.tip p {
+  margin-top: 0.2rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  line-height: 1.35;
+}
+
+/* ---------- Qiziqish tanlash ---------- */
+.interests {
+  background: linear-gradient(180deg, #fff6e6, var(--sea-light));
+}
+.interests__grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: 1fr;
+  gap: 0.8rem;
+  padding: 1rem 1rem 0.4rem;
+}
+.pickcard {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem;
+  border-radius: 1.8rem;
+  background: #fff;
+  box-shadow: 0 0.4rem 0 var(--line-2), 0 0.7rem 1rem var(--shadow);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+.pickcard .pic {
+  max-height: 5.6rem;
+  width: auto;
+  height: 80%;
+}
+.pickcard.is-down {
+  transform: translateY(0.3rem);
+  box-shadow: 0 0.1rem 0 var(--line-2);
+}
+.pickcard.is-on {
+  background: #e7f9ee;
+  box-shadow: 0 0.4rem 0 var(--green-dark), 0 0 0 0.3rem var(--green);
+}
+.pickcard__check {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font: 800 1.3rem/2rem var(--font-head);
+  text-align: center;
+  transform: scale(0);
+  transition: transform 0.2s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+.pickcard.is-on .pickcard__check {
+  transform: scale(1);
+}
+.interests__ok {
+  display: flex;
+  justify-content: center;
+  padding: 0.5rem 0 0.7rem;
+}
+.interests__ok .btn--round {
+  width: 5.4rem;
+  min-height: 5.4rem;
+}
+
+/* ---------- Kim o'ynaydi? ---------- */
+.who {
+  background: linear-gradient(180deg, #bfeaf0, var(--sea-light));
+}
+.who__top {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.8rem 1rem 0;
+}
+.who__list {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-content: center;
+  gap: 1rem;
+  padding: 1rem 1.2rem;
+}
+.who__list--2 {
+  grid-template-columns: 1fr;
+  justify-items: center;
+}
+.who__list--2 .who__card {
+  width: 13rem;
+}
+.who__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 1.1rem 0.8rem 0.9rem;
+  border-radius: 2rem;
+  background: #fff;
+  box-shadow: 0 0.45rem 0 var(--line-2), 0 0.8rem 1.2rem var(--shadow);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+.who__card.is-down {
+  transform: translateY(0.3rem);
+  box-shadow: 0 0.12rem 0 var(--line-2);
+}
+.who__pic {
+  width: 6.4rem;
+  height: 6.4rem;
+}
+.who__name {
+  font: 800 1.5rem/1.1 var(--font-head);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---------- Xarita ---------- */
+.map {
+  background:
+    radial-gradient(60% 18% at 20% 62%, rgba(255, 255, 255, 0.35), transparent 70%),
+    radial-gradient(50% 14% at 85% 86%, rgba(255, 255, 255, 0.3), transparent 70%),
+    linear-gradient(180deg, #a5e3ea 0%, #7fd3de 100%);
+}
+.map__top {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.6rem 0.9rem 0.5rem;
+}
+.me {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 3.4rem;
+  max-width: 11rem;
+  padding: 0 1rem 0 0.3rem;
+  border-radius: 1.7rem;
+  background: #fff;
+  box-shadow: 0 0.25rem 0 var(--line-2);
+}
+.me__pic {
+  width: 2.8rem;
+  height: 2.8rem;
+  padding: 0.25rem;
+  border-radius: 50%;
+  background: var(--sea-light);
+  flex: none;
+}
+.me__name {
+  font: 800 1.2rem/1 var(--font-head);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.albumbtn {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  height: 3.4rem;
+  padding: 0 1rem 0 0.8rem;
+  border-radius: 1.7rem;
+  background: var(--sun);
+  box-shadow: 0 0.25rem 0 var(--sun-dark);
+  font: 800 1.25rem/1 var(--font-head);
+  color: var(--ink);
+}
+.albumbtn span {
+  font-size: 0.95rem;
+  opacity: 0.65;
+}
+.albumbtn.is-down {
+  transform: translateY(0.2rem);
+  box-shadow: 0 0.05rem 0 var(--sun-dark);
+}
+
+.journey {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.2rem 0.9rem 0.3rem;
+  padding: 0.6rem 0.8rem 0.6rem 0.3rem;
+}
+.journey__bird {
+  flex: none;
+  width: 4.6rem;
+}
+.journey__mid {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.journey__text {
+  font: 800 1.12rem/1.12 var(--font-head);
+}
+.journey__steps {
+  display: flex;
+  gap: 0.5rem;
+}
+.step {
+  position: relative;
+  width: 2.9rem;
+  height: 2.9rem;
+  padding: 0.45rem;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--g) 16%, #fff);
+  box-shadow: inset 0 0 0 0.16rem color-mix(in srgb, var(--g) 45%, #fff);
+}
+.step.is-next {
+  box-shadow: inset 0 0 0 0.2rem var(--orange);
+  animation: glow 1.2s ease-in-out infinite;
+}
+.step.is-done {
+  opacity: 0.9;
+}
+.step i {
+  position: absolute;
+  right: -0.3rem;
+  bottom: -0.2rem;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font: 800 0.9rem/1.35rem var(--font-head);
+  text-align: center;
+  font-style: normal;
+}
+.journey__play .btn--round {
+  width: 5rem;
+  min-width: 5rem;
+  min-height: 5rem;
+}
+.journey__star {
+  width: 5rem;
+  height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--sun);
+}
+
+.isles {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+}
+.isles::-webkit-scrollbar {
+  display: none;
+}
+.isles__page {
+  flex: none;
+  width: 100%;
+  height: 100%;
+  scroll-snap-align: start;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(3, 1fr);
+  gap: 0.2rem 0.6rem;
+  padding: 0.3rem 0.9rem 0.2rem;
+}
+.isle {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  animation: float 4s ease-in-out infinite;
+  animation-delay: calc(var(--i) * -0.7s);
+}
+.isle__art {
+  position: relative;
+  width: min(100%, 11.6rem);
+  flex: 1;
+  min-height: 0;
+  max-height: 8.7rem;
+  aspect-ratio: 160 / 118;
+  transition: transform 0.1s;
+}
+.isle.is-down .isle__art {
+  transform: scale(0.93);
+}
+.isle__land {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: auto;
+}
+.isle__icon {
+  position: absolute;
+  left: 50%;
+  bottom: 30%;
+  width: 46%;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 0.25rem 0.2rem rgba(0, 0, 0, 0.18));
+}
+.isle__label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: -0.35rem;
+  padding: 0.28rem 0.7rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 0.2rem 0 rgba(11, 110, 123, 0.25);
+  font: 800 1.02rem/1 var(--font-head);
+  white-space: nowrap;
+  z-index: 1;
+}
+.isle__count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.1rem;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.isle__count svg {
+  color: var(--line-2);
+}
+.isle__count.is-full,
+.isle__count.is-full svg {
+  color: var(--sun-dark);
+}
+.isle.is-best .isle__label {
+  box-shadow: 0 0 0 0.2rem var(--orange), 0 0.2rem 0 rgba(11, 110, 123, 0.25);
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1rem;
+  padding: 0.3rem 0 0.7rem;
+}
+.pager .btn--round {
+  width: 4.1rem;
+  min-width: 4.1rem;
+  min-height: 4.1rem;
+}
+.pager__dots {
+  display: flex;
+  gap: 0.5rem;
+}
+.pager__dots i {
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+}
+.pager__dots i.is-on {
+  background: var(--orange);
+  transform: scale(1.2);
+}
+
+/* ---------- Darvoza ---------- */
+.gate {
+  background: var(--foam);
+}
+.gate__top {
+  padding: 0.8rem 1rem 0;
+}
+.gate__box {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0 1.5rem 1rem;
+}
+.gate__lock {
+  width: 4rem;
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--sea-light);
+  color: var(--sea-deep);
+}
+.gate__box h2 {
+  font-size: 1.8rem;
+}
+.gate__hint {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.gate__q {
+  margin: 0.6rem 0;
+  font: 800 2.6rem/1 var(--font-head);
+}
+.gate__q[data-shake='1'] {
+  animation: soft-shake 0.4s;
+}
+.gate__q.is-locked {
+  opacity: 0.35;
+}
+.gate__in {
+  display: inline-block;
+  min-width: 4.2rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.9rem;
+  background: #fff;
+  box-shadow: inset 0 0 0 0.16rem var(--line-2);
+  text-align: center;
+  color: var(--sea-deep);
+}
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 4.9rem);
+  gap: 0.6rem;
+}
+.key {
+  height: 3.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1.1rem;
+  background: #fff;
+  box-shadow: 0 0.25rem 0 var(--line-2);
+  font: 800 1.7rem var(--font-head);
+}
+.key.is-down {
+  transform: translateY(0.2rem);
+  box-shadow: 0 0.05rem 0 var(--line-2);
+}
+.key--ok {
+  background: var(--green);
+  color: #fff;
+  box-shadow: 0 0.25rem 0 var(--green-dark);
+}
+.key--del {
+  color: var(--ink-soft);
+}
+.key[disabled] {
+  opacity: 0.4;
+}
+
+/* ---------- Dam olish ---------- */
+.sleep {
+  background: linear-gradient(180deg, #16213f 0%, #1f3a63 55%, #0b6e7b 100%);
+  color: #fff;
+}
+.sleep--day {
+  background: linear-gradient(180deg, #fff3d6, var(--sea-light));
+  color: var(--ink);
+}
+.sleep__top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.8rem 1rem 0;
+}
+.sleep__sky {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.sleep__moon {
+  position: absolute;
+  top: 9%;
+  left: 12%;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  box-shadow: inset -1.4rem -0.6rem 0 0 #ffe9a8;
+  transform: rotate(-20deg);
+}
+.sleep__sky i {
+  position: absolute;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: #fff;
+  animation: twinkle 2.6s ease-in-out infinite;
+}
+@keyframes twinkle {
+  50% {
+    opacity: 0.2;
+    transform: scale(0.6);
+  }
+}
+.sleep__mid {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  padding: 0 1.6rem;
+  text-align: center;
+}
+.sleep__bird {
+  position: relative;
+  width: 11rem;
+}
+.sleep__nest {
+  position: absolute;
+  left: -8%;
+  right: -8%;
+  bottom: -0.4rem;
+  height: 3rem;
+  border-radius: 0 0 5rem 5rem / 0 0 3rem 3rem;
+  background: repeating-linear-gradient(100deg, #b98749 0 0.5rem, #9a6c33 0.5rem 1rem);
+  box-shadow: 0 0.4rem 0 rgba(0, 0, 0, 0.2);
+}
+.sleep__mid h2 {
+  font-size: 1.75rem;
+}
+.sleep__count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border-radius: 1.2rem;
+  background: rgba(255, 255, 255, 0.14);
+  font: 800 1.15rem var(--font-head);
+}
+.sleep__count svg {
+  color: var(--sun);
+}
+.sleep--day .sleep__count {
+  background: #fff;
+}
+.sleep__task {
+  font-size: 1.02rem;
+  font-weight: 600;
+  opacity: 0.85;
+  max-width: 19rem;
+}
+.sleep__foot {
+  display: flex;
+  justify-content: center;
+  padding: 0 1.2rem 1.4rem;
+  min-height: 5.5rem;
+}
+.sleep__parent {
+  font-size: 0.85rem;
+  font-weight: 600;
+  opacity: 0.6;
+  text-align: center;
+  align-self: flex-end;
+}
+
+/* ---------- Badantarbiya ---------- */
+.break {
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  background: linear-gradient(180deg, #fff3d6, #ffe0b3);
+  text-align: center;
+}
+.break h2 {
+  font-size: 1.9rem;
+  color: var(--orange-dark);
+}
+.break__bird {
+  width: 12rem;
+}
+.break__text {
+  min-height: 3.6rem;
+  font: 800 1.5rem/1.2 var(--font-head);
+  animation: bubble-pop 0.3s both;
+}

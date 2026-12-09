@@ -1,0 +1,188 @@
+.game {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--g) 22%, #fff) 0%, var(--sea-light) 46%);
+}
+.game__top {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 0.9rem 0.3rem;
+  min-height: 5.4rem;
+}
+.game__title {
+  flex: 1;
+  min-width: 0;
+  font: 800 1.15rem/1.1 var(--font-head);
+  color: var(--gd);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.game__dots {
+  flex: none;
+}
+.game__dots .dots i {
+  background: #fff;
+}
+.game__dots .dots i.is-done {
+  background: var(--sun);
+}
+.game__stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  touch-action: none;
+}
+.game__loading {
+  filter: drop-shadow(0 0.6rem 0.8rem var(--shadow));
+}
+
+/* G'alaba ekrani */
+.win {
+  position: absolute;
+  inset: 0;
+  z-index: 85;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem;
+  background: rgba(11, 60, 75, 0.6);
+  animation: fade-in 0.25s both;
+}
+.win__box {
+  position: relative;
+  z-index: 81;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 1.4rem 1.2rem 1.2rem;
+  background: #fff;
+  border-radius: 2.2rem;
+  box-shadow: 0 0.5rem 0 var(--line-2), 0 1.5rem 3rem rgba(0, 0, 0, 0.3);
+}
+.win__bird {
+  width: 8.5rem;
+}
+.win__title {
+  font: 800 1.9rem/1.1 var(--font-head);
+  color: var(--orange);
+  text-align: center;
+}
+.win__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 1.6rem;
+  background: var(--foam);
+  box-shadow: inset 0 0 0 0.2rem var(--line);
+}
+.win__pic {
+  width: 9rem;
+  height: 9rem;
+  filter: drop-shadow(0 0.5rem 0.5rem var(--shadow));
+}
+.win__name {
+  font: 800 1.7rem/1.1 var(--font-head);
+}
+.win__fact {
+  font: 700 1.15rem/1.3 var(--font-text);
+  color: var(--ink-soft);
+  text-align: center;
+}
+.win__more {
+  display: flex;
+  gap: 0.5rem;
+}
+.win__thumb {
+  width: 3.4rem;
+  height: 3.4rem;
+  padding: 0.4rem;
+  border-radius: 1rem;
+  background: var(--foam);
+  box-shadow: inset 0 0 0 0.16rem var(--line);
+}
+.win__thumb.is-on {
+  box-shadow: inset 0 0 0 0.22rem var(--orange);
+}
+.win__btns {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+.win__btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  font: 800 1rem/1 var(--font-head);
+  color: var(--ink-soft);
+}
+.win__btn .btn--round {
+  width: 5.2rem;
+  min-width: 5.2rem;
+  min-height: 5.2rem;
+}
+
+/* Faoliyatlar menyusi */
+.modes {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-content: center;
+  gap: 0.9rem;
+  padding: 0.6rem 1rem;
+}
+.mode {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-height: 8.6rem;
+  padding: 0.7rem 0.5rem;
+  border-radius: 1.8rem;
+  background: #fff;
+  box-shadow: 0 0.4rem 0 var(--line-2), 0 0.8rem 1.2rem var(--shadow);
+  transition: transform 0.08s, box-shadow 0.08s;
+}
+.modes--many .mode {
+  min-height: 7.2rem;
+}
+.mode:active {
+  transform: translateY(0.3rem);
+  box-shadow: 0 0.1rem 0 var(--line-2);
+}
+.mode.is-best {
+  box-shadow: 0 0.4rem 0 var(--gd), 0 0 0 0.25rem var(--g), 0 0.8rem 1.2rem var(--shadow);
+}
+.mode__pic {
+  width: 4.6rem;
+  height: 4.6rem;
+}
+.modes--many .mode__pic {
+  width: 3.7rem;
+  height: 3.7rem;
+}
+.mode__title {
+  font: 800 1.1rem/1.1 var(--font-head);
+  text-align: center;
+}
+.mode__done {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.6rem;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font: 800 1.1rem/1.7rem var(--font-head);
+  text-align: center;
+}

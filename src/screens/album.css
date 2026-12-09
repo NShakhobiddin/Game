@@ -1,0 +1,177 @@
+.album {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--g) 26%, #fff), var(--foam) 55%);
+}
+.album__top {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.6rem 0.9rem 0.3rem;
+}
+.album__top h2 {
+  flex: 1;
+  font-size: 1.3rem;
+  line-height: 1.05;
+}
+.album__total {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 1rem;
+  background: #fff;
+  font: 800 1.05rem var(--font-head);
+}
+.album__total svg {
+  color: var(--sun);
+}
+.album__isle {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.9rem 0.6rem;
+}
+.album__isle .btn--round {
+  width: 4.1rem;
+  min-width: 4.1rem;
+  min-height: 4.1rem;
+}
+.album__name {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+  animation: bubble-pop 0.25s both;
+}
+.album__icon {
+  width: 3.6rem;
+  height: 3.6rem;
+  filter: drop-shadow(0 0.3rem 0.3rem var(--shadow));
+}
+.album__name b {
+  font: 800 1.3rem/1.1 var(--font-head);
+  color: var(--gd);
+}
+.album__name span:last-child {
+  font: 800 0.95rem var(--font-head);
+  color: var(--ink-soft);
+}
+.album__grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-content: start;
+  gap: 0.6rem;
+  padding: 0.3rem 0.9rem 1rem;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+.album__grid--4 {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+.stk {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.5rem 0.3rem 0.4rem;
+  border-radius: 1.2rem;
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow: inset 0 0 0 0.14rem var(--line);
+  animation: pop-in 0.3s both;
+}
+.stk__pic {
+  width: 62%;
+  aspect-ratio: 1;
+  filter: brightness(0) opacity(0.13);
+}
+.stk__name {
+  max-width: 100%;
+  font: 800 0.86rem/1.1 var(--font-head);
+  color: var(--line-2);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.stk.is-got {
+  background: #fff;
+  box-shadow: 0 0.25rem 0 var(--line-2);
+}
+.stk.is-got .stk__pic {
+  filter: none;
+}
+.stk.is-got .stk__name {
+  color: var(--ink);
+}
+.stk.is-got.is-down {
+  transform: translateY(0.2rem);
+  box-shadow: 0 0.05rem 0 var(--line-2);
+}
+
+/* Bilim kartasi */
+.kcard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  text-align: center;
+  overflow-y: auto;
+}
+.kcard__pic {
+  width: 10rem;
+  height: 10rem;
+  filter: drop-shadow(0 0.5rem 0.5rem var(--shadow));
+}
+.kcard h3 {
+  font-size: 2rem;
+}
+.kcard__fact {
+  font: 700 1.25rem/1.3 var(--font-text);
+}
+.kcard__more {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 1.2rem;
+  background: #fff6e0;
+  text-align: left;
+}
+.kcard__more b {
+  font: 800 1rem var(--font-head);
+  color: var(--orange-dark);
+}
+.kcard__more p {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.kcard__more--q {
+  background: var(--sea-light);
+}
+.kcard__more--q b {
+  color: var(--sea-deep);
+}
+.kcard__a {
+  margin-top: 0.3rem;
+  color: var(--ink-soft);
+}
+.kcard__btns {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 0.4rem;
+}
+.kcard__bridge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 4.4rem;
+  padding: 0 1rem;
+  border-radius: 1.4rem;
+  background: color-mix(in srgb, var(--g) 16%, #fff);
+  box-shadow: 0 0.3rem 0 color-mix(in srgb, var(--g) 50%, #fff);
+  font: 800 1.05rem/1.1 var(--font-head);
+  text-align: left;
+}

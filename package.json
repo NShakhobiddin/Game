@@ -14,9 +14,9 @@
     "icons": "node scripts/build-icons.mjs",
     "lines:export": "node scripts/export-lines.mjs",
     "size": "node scripts/check-size.mjs",
-    "predev": "node scripts/build-icons.mjs",
-    "prebuild": "node scripts/build-icons.mjs",
-    "pree2e": "node scripts/build-icons.mjs"
+    "predev": "node scripts/build-icons.mjs && node scripts/build-art.mjs",
+    "prebuild": "node scripts/build-icons.mjs && node scripts/build-art.mjs",
+    "pree2e": "node scripts/build-icons.mjs && node scripts/build-art.mjs"
   },
   "dependencies": {
     "@preact/signals": "^2.11.4",

@@ -1,7 +1,7 @@
 /** 5-bosqich: sayyorada. Sakrash sinovi: balandlik tortishish kuchiga teskari proporsional. */
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { sfx, tone } from '@/platform/audio';
-import { E2E, later } from '@/platform/env';
+import { E2E, later, mark } from '@/platform/env';
 import { haptic } from '@/platform/haptics';
 import { useGame } from '@/ui/game';
 import { px, useSize } from '@/ui/hooks';
@@ -97,14 +97,14 @@ export function Planet(p: { dest: Dest; onDone: () => void }) {
         </div>
       </div>
       <div class="rk-planet__btns">
-        <button ref={jumpBtn} type="button" class="rk-jump" data-testid="jump" {...tap(jump, { sound: false, haptic: false })}>
+        <button ref={jumpBtn} type="button" class="rk-jump" data-testid="jump" data-right={mark(jumps === 0)} {...tap(jump, { sound: false, haptic: false })}>
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M12 4v13M5.500 10.500 12 4l6.500 6.500" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
             <path d="M6 21h12" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" />
           </svg>
         </button>
         {jumps > 0 && (
-          <div ref={doneBtn} class="pop">
+          <div ref={doneBtn} class="pop" data-right={mark(true)}>
             <Btn round kind="green" icon="check" label="Tayyor" onTap={done} testid="planet-done" />
           </div>
         )}
@@ -135,7 +135,7 @@ export function SunView(p: { onDone: () => void }) {
         <RocketArt parts={PART_SETS[g.level]} />
       </div>
       {ready && (
-        <div ref={btn} class="rk-sun__btn pop">
+        <div ref={btn} class="rk-sun__btn pop" data-right={mark(true)}>
           <Btn
             round
             kind="green"

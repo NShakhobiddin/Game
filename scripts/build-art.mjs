@@ -10,7 +10,7 @@ rmSync(outDir, { recursive: true, force: true });
 
 let count = 0;
 let bytes = 0;
-for (const file of readdirSync(join(root, 'art')).filter((f) => f.endsWith('.mjs')).sort()) {
+for (const file of readdirSync(join(root, 'art'), { withFileTypes: true }).filter((f) => f.isFile() && f.name.endsWith('.mjs')).map((f) => f.name).sort()) {
   const mod = await import(pathToFileURL(join(root, 'art', file)).href);
   for (const [name, svg] of Object.entries(mod.default)) {
     const p = join(outDir, `${name}.svg`);

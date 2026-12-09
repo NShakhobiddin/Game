@@ -107,12 +107,17 @@ export function Pairs(p: PairsProps) {
         const isFound = found.includes(c.pair);
         const isOpen = open.includes(c.key);
         const up = !p.hidden || isOpen || isFound;
+        // Sinov rejimi: navbatda bosilishi kerak bo'lgan karta belgilanadi
+        const firstFree = cards.find((x) => !found.includes(x.pair));
+        const want =
+          open.length === 0 ? firstFree?.key === c.key : open.length === 1 && !open.includes(c.key) && cards.find((x) => x.key === open[0])!.pair === c.pair;
         return (
           <button
             key={c.key}
             type="button"
             class={`pcard ${up ? 'is-up' : ''} ${isFound ? 'is-found' : ''} ${isOpen ? 'is-open' : ''} ${isOpen && bad ? 'is-bad' : ''}`}
             data-pair={E2E ? c.pair : undefined}
+            data-right={E2E && want && !isFound ? '1' : undefined}
             data-found={isFound ? '1' : undefined}
             {...tap(() => press(c), { sound: false, haptic: false })}
           >

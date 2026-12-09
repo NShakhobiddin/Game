@@ -15,7 +15,7 @@ import { haptic } from '@/platform/haptics';
 import { tg } from '@/platform/telegram';
 import { GAME_LOADERS } from '@/games';
 import { Bubble, Hudhud, type Mood } from './Hudhud';
-import { Btn, Confetti, Dots, Pic } from './kit';
+import { Btn, Confetti, Dots, HintHand, Pic } from './kit';
 import './game.css';
 
 export interface GameDef {
@@ -266,8 +266,14 @@ export function ModeMenu(p: { modes: ModeDef[]; onPick: (id: string) => void; ch
     g.say('pick.mode');
     g.progress(0, 0);
   }, []);
+  const [hand, setHand] = useState(false);
+  const host = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const t = setTimeout(() => setHand(true), 100);
+    return () => clearTimeout(t);
+  }, []);
   return (
-    <div class={`modes modes--${list.length > 4 ? 'many' : 'few'}`}>
+    <div ref={host} class={`modes modes--${list.length > 4 ? 'many' : 'few'}`}>
       {list.map((m) => (
         <button
           type="button"
@@ -288,6 +294,7 @@ export function ModeMenu(p: { modes: ModeDef[]; onPick: (id: string) => void; ch
         </button>
       ))}
       {p.children}
+      <HintHand show={hand} delay={5000} from={() => host.current?.querySelector('.is-best')} />
     </div>
   );
 }

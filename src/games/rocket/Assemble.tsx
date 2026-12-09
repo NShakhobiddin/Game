@@ -1,7 +1,7 @@
 /** 1-bosqich: raketani yig'ish (va Qiyin bosqichda yoqilg'i quyish). */
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { sfx, tone } from '@/platform/audio';
-import { E2E, later } from '@/platform/env';
+import { later, mark } from '@/platform/env';
 import { haptic } from '@/platform/haptics';
 import { useDnD } from '@/ui/dnd';
 import { useGame } from '@/ui/game';
@@ -41,7 +41,9 @@ export function Assemble(p: { onDone: () => void }) {
   const minBox = Math.min(70, side * 0.9);
   const below = ry + 340 * u + (size.h * 0.93 - ry - 340 * u) / 2;
 
+  const [picked, setPicked] = useState<string | null>(null);
   const dnd = useDnD({
+    onPick: setPicked,
     accepts: (i, t) => i === t,
     onDrop: (i, t) => i === t,
     onPlaced: (i) => {
@@ -91,11 +93,19 @@ export function Assemble(p: { onDone: () => void }) {
       <div class="rk-shop__floor" />
       {u > 0 && (
         <>
-          <div class="rk-outline" style={{ left: px(rx), top: px(ry), width: px(200 * u), height: px(340 * u) }}>
+          <div
+            class="rk-outline"
+            style={{ left: px(rx), top: px(ry), width: px(200 * u), height: px(340 * u) }}
+            data-right={mark(!!picked)}
+            onPointerUp={() => {
+              // Qism tanlangan bo'lsa, konturning istalgan joyini bosish uni o'z o'rniga yuboradi
+              if (picked) dnd.send(picked, picked);
+            }}
+          >
             <Outline parts={ids} placed={placed} />
             {ids.map((id) => {
               const q = PARTS[id];
-              return <div key={id} class="rk-slot" style={{ left: px(q.x * u), top: px(q.y * u), width: px(q.w * u), height: px(q.h * u) }} {...dnd.target(id)} />;
+              return <div key={id} class="rk-slot" style={{ left: px(q.x * u), top: px(q.y * u), width: px(q.w * u), height: px(q.h * u) }} {...dnd.target(id)} onPointerUp={undefined} />;
             })}
           </div>
           {ids.map((id) => {
@@ -112,6 +122,7 @@ export function Assemble(p: { onDone: () => void }) {
                 class={`rk-part draggable ${placed.includes(id) ? 'is-placed' : ''}`}
                 style={{ left: px(cx - w / 2), top: px(cy - h / 2), width: px(w), height: px(h), zIndex: 10 + q.z }}
                 data-placed={placed.includes(id) ? '1' : undefined}
+                data-right={mark(!picked && id === next)}
                 {...dnd.item(id)}
               >
                 <div style={{ flex: 'none', width: px(q.w * u), height: px(q.h * u) }}>
@@ -195,10 +206,10 @@ function Fuel(p: { onDone: () => void }) {
         </div>
         <div class="rk-fuel__side">
           <div class="rk-fuel__count" data-testid="fuel-count">{n}</div>
-          <button ref={pump} type="button" class="rk-pump" data-testid="fuel-add" data-need={E2E ? N : undefined} {...tap(add, { sound: false, haptic: false })}>
+          <button ref={pump} type="button" class="rk-pump" data-testid="fuel-add" data-right={mark(state === 'play' && n < N)} {...tap(add, { sound: false, haptic: false })}>
             <Pic id={'fe:fuel-pump'} />
           </button>
-          <div ref={check}>
+          <div ref={check} data-right={mark(state === 'play' && n === N)}>
             <Btn round kind="green" icon="check" label="Tayyor" disabled={n === 0 || state !== 'play'} onTap={confirm} testid="fuel-ok" />
           </div>
         </div>

@@ -1,7 +1,7 @@
 /** 3–4-bosqich: manzil tanlash, uchish va qo'nish. */
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { noise, sfx, tone } from '@/platform/audio';
-import { E2E, later } from '@/platform/env';
+import { E2E, later, mark } from '@/platform/env';
 import { haptic } from '@/platform/haptics';
 import { useGame } from '@/ui/game';
 import { px, useSize } from '@/ui/hooks';
@@ -29,6 +29,7 @@ export function PickDest(p: { onPick: (d: Dest) => void }) {
             class={`rk-dest rk-dest--${i}`}
             data-testid={`dest-${d.id}`}
             data-new={g.has(stickerOf(d.id)) ? undefined : '1'}
+            data-right={mark(i === 0)}
             {...tap(() => p.onPick(d), { sound: 'open' })}
           >
             <span class="rk-dest__pic float" style={{ animationDelay: `${-i * 0.9}s` }}>

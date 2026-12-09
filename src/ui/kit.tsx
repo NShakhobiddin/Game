@@ -139,7 +139,7 @@ export function Btn(p: BtnProps) {
 export function Dots(p: { total: number; done: number }) {
   const n = Math.min(p.total, 10);
   return (
-    <div class="dots" aria-hidden="true">
+    <div class={`dots ${n > 6 ? 'dots--many' : ''}`} aria-hidden="true">
       {Array.from({ length: n }, (_, i) => (
         <i class={i < p.done ? 'is-done' : i === p.done ? 'is-now' : ''} />
       ))}

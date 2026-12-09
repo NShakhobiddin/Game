@@ -1,9 +1,9 @@
-import { useEffect } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import { route, go } from '@/core/router';
 import { enterProfile, nextJourneyGame, openGame, startSession, toMap } from '@/core/session';
 import * as S from '@/core/state';
 import { loadVoiceManifest, setSoundOn } from '@/platform/audio';
-import { BASE, QUERY } from '@/platform/env';
+import { BASE, E2E, QUERY } from '@/platform/env';
 import { GAME_IDS, type GameId } from '@/content/games';
 import type { Level } from '@/core/types';
 import { tg } from '@/platform/telegram';
@@ -65,8 +65,14 @@ export function App() {
     void boot();
   }, []);
   const r = route.value;
+  const [settling, setSettling] = useState(false);
+  useEffect(() => {
+    setSettling(true);
+    const t = setTimeout(() => setSettling(false), E2E ? 0 : 350);
+    return () => clearTimeout(t);
+  }, [r.name]);
   return (
-    <div class="stage" data-route={r.name}>
+    <div class={`stage ${settling ? 'is-settling' : ''}`} data-route={r.name}>
       <Screen />
       {!tg.inTelegram && r.name === 'welcome' && <div class="tg-note">Telegram ichida ochsangiz, natijalar bulutda saqlanadi</div>}
       <div class="landscape-note">

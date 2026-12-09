@@ -172,3 +172,52 @@ describe('ota-ona hisoboti', () => {
     expect(get('motorika').total).toBe(0);
   });
 });
+
+import { DESTS, jumpFactor, makeQuiz, offer } from '../../src/games/rocket/data';
+
+describe('raketa: manzillar va viktorina', () => {
+  it('10 ta manzil bor va tortishish kuchi TZ dagi qiymatlarga teng', () => {
+    expect(DESTS).toHaveLength(10);
+    const g = Object.fromEntries(DESTS.map((d) => [d.id, d.g]));
+    expect(g).toMatchObject({ merkuriy: 0.38, venera: 0.9, yer: 1, oy: 0.17, mars: 0.38, yupiter: 2.5, saturn: 1.07, uran: 0.89, neptun: 1.14 });
+  });
+  it('sakrash balandligi tortishish kuchiga teskari proporsional', () => {
+    expect(jumpFactor(1)).toBe(1);
+    expect(jumpFactor(0.17)).toBeCloseTo(5.88, 1);
+    expect(jumpFactor(2.5)).toBeCloseTo(0.4, 5);
+    expect(jumpFactor(0.38) * 0.38).toBeCloseTo(1, 5);
+  });
+  it('avval yangi manzillar taklif qilinadi', () => {
+    const first = offer(() => false);
+    expect(first.map((d) => d.id)).toEqual(['oy', 'mars', 'venera']);
+    const later = offer((id) => id === 'oy' || id === 'mars');
+    expect(later.slice(0, 2).map((d) => d.id)).toEqual(['venera', 'merkuriy']);
+    expect(['oy', 'mars']).toContain(later[2]!.id);
+    expect(offer(() => true)).toHaveLength(3);
+  });
+  it('viktorina javoblari to\'g\'ri: tartib, kattalik, yaqinlik', () => {
+    const all = DESTS.map((d) => d.id);
+    for (let i = 0; i < 50; i++) {
+      for (const q of makeQuiz(all, 9)) {
+        const ds = q.ids.map((id) => DESTS.find((d) => d.id === id)!);
+        if (q.kind === 'order') {
+          const orders = ds.map((d) => d.order);
+          expect([...orders].sort((a, b) => a - b)).toEqual(orders);
+        } else {
+          expect(q.ids).toContain(q.answer);
+          const a = DESTS.find((d) => d.id === q.answer)!;
+          if (q.line === 'q.big') expect(Math.max(...ds.map((d) => d.size))).toBe(a.size);
+          if (q.line === 'q.small') expect(Math.min(...ds.map((d) => d.size))).toBe(a.size);
+          if (q.line === 'q.near') expect(Math.min(...ds.map((d) => d.order))).toBe(a.order);
+          if (q.line === 'q.jump') expect(Math.min(...ds.map((d) => d.g))).toBe(a.g);
+          if (q.line === 'q.ring') expect(a.id).toBe('saturn');
+          if (q.line === 'q.star') expect(a.id).toBe('quyosh');
+        }
+      }
+    }
+  });
+  it('kam manzil ochilganda viktorina xato bermaydi', () => {
+    expect(makeQuiz([], 2)).toEqual([]);
+    expect(makeQuiz(['oy', 'mars'], 2).length).toBeLessThanOrEqual(2);
+  });
+});

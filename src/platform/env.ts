@@ -39,3 +39,11 @@ export function clamp(v: number, min: number, max: number): number {
 
 /** Ulashishda yuboriladigan havola. Bot manzili ma'lum bo'lganda t.me/<bot>/<ilova> ko'rinishiga almashtiriladi. */
 export const APP_LINK = 'https://nshakhobiddin.github.io/Game/';
+
+/**
+ * Avtomatik sinov uchun belgi: "hozir shu element bosilishi kerak".
+ * Faqat sinov rejimida qo'yiladi: `data-right={mark(shart)}`.
+ */
+export function mark(on: boolean): '1' | undefined {
+  return E2E && on ? '1' : undefined;
+}

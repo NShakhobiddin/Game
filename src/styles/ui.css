@@ -525,3 +525,12 @@
     transform: rotate(3deg);
   }
 }
+
+/* Nuqtalar ko'p bo'lsa, kichrayadi (o'yin nomi sig'ishi uchun) */
+.dots--many {
+  gap: 0.22rem;
+}
+.dots--many i {
+  width: 0.72rem;
+  height: 0.72rem;
+}

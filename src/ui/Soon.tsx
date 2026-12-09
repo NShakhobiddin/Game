@@ -1,5 +1,6 @@
 /** Vaqtinchalik o'rin: o'yin hali qo'shilmagan. */
 import { useEffect } from 'preact/hooks';
+import { mark } from '@/platform/env';
 import { useGame } from './game';
 import { Btn, Pic } from './kit';
 
@@ -13,7 +14,9 @@ export function Soon() {
       <div class="float" style={{ width: '10rem' }}>
         <Pic id={g.meta.icon} />
       </div>
-      <Btn icon="check" kind="green" onTap={() => g.finish()} testid="soon-finish" label="Tayyor" />
+      <div data-right={mark(true)}>
+        <Btn icon="check" kind="green" onTap={() => g.finish()} testid="soon-finish" label="Tayyor" />
+      </div>
     </div>
   );
 }

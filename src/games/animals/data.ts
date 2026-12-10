@@ -7,15 +7,17 @@ export interface Habitat {
   at: string;
   pic: string;
   color: string;
+  /** Manzara (uy kartasi uchun kichik rasm) */
+  bg: string;
 }
 
 export const HABITATS: Habitat[] = [
-  { id: 'ferma', name: 'Ferma', at: 'fermada', pic: 'fe:house-with-garden', color: '#E39B2D' },
-  { id: 'ormon', name: 'Oʻrmon', at: 'oʻrmonda', pic: 'fe:evergreen-tree', color: '#3DBE7A' },
-  { id: 'chol', name: 'Choʻl', at: 'choʻlda', pic: 'fe:desert', color: '#D9A23F' },
-  { id: 'okean', name: 'Okean', at: 'okeanda', pic: 'fe:water-wave', color: '#2F8FE0' },
-  { id: 'qutb', name: 'Qutb', at: 'qutbda', pic: 'fe:snowflake', color: '#6CC5E8' },
-  { id: 'tog', name: 'Togʻ', at: 'togʻda', pic: 'fe:snow-capped-mountain', color: '#8C7BD8' },
+  { id: 'ferma', bg: 'im:g/th-farm.webp', name: 'Ferma', at: 'fermada', pic: 'fe:house-with-garden', color: '#E39B2D' },
+  { id: 'ormon', bg: 'im:g/th-forest.webp', name: 'Oʻrmon', at: 'oʻrmonda', pic: 'fe:evergreen-tree', color: '#3DBE7A' },
+  { id: 'chol', bg: 'im:g/th-desert.webp', name: 'Choʻl', at: 'choʻlda', pic: 'fe:desert', color: '#D9A23F' },
+  { id: 'okean', bg: 'im:g/th-ocean.webp', name: 'Okean', at: 'okeanda', pic: 'fe:water-wave', color: '#2F8FE0' },
+  { id: 'qutb', bg: 'im:g/th-polar.webp', name: 'Qutb', at: 'qutbda', pic: 'fe:snowflake', color: '#6CC5E8' },
+  { id: 'tog', bg: 'im:g/th-mountain.webp', name: 'Togʻ', at: 'togʻda', pic: 'fe:snow-capped-mountain', color: '#8C7BD8' },
 ];
 
 export interface Animal {
@@ -38,13 +40,13 @@ export const ANIMALS: Animal[] = [
 
   A('ayiq', 'Ayiq', 'fe:bear', 'ormon', true),
   A('tulki', 'Tulki', 'fe:fox', 'ormon', true),
-  A('bugu', 'Buxoro bugʻusi', 'fe:deer', 'ormon', true),
+  A('bugu', 'Buxoro bugʻusi', 'im:g/an-bugu.webp', 'ormon', true),
   A('bori', 'Boʻri', 'fe:wolf', 'ormon'),
   A('tipratikan', 'Tipratikan', 'fe:hedgehog', 'ormon'),
 
   A('tuya', 'Tuya', 'fe:two-hump-camel', 'chol', true),
-  A('jayron', 'Jayron', 'im:a/animals/jayron.svg', 'chol', true),
-  A('toshbaqa', 'Choʻl toshbaqasi', 'fe:turtle', 'chol', true),
+  A('jayron', 'Jayron', 'im:g/an-jayron.webp', 'chol', true),
+  A('toshbaqa', 'Choʻl toshbaqasi', 'im:g/an-toshbaqa.webp', 'chol', true),
   A('kaltakesak', 'Kaltakesak', 'fe:lizard', 'chol'),
   A('ilon', 'Ilon', 'fe:snake', 'chol'),
 
@@ -60,9 +62,9 @@ export const ANIMALS: Animal[] = [
   A('boyqush', 'Qutb boyqushi', 'im:a/animals/qutb-boyqushi.svg', 'qutb'),
   A('qutbtulki', 'Qutb tulkisi', 'im:a/animals/qutb-tulkisi.svg', 'qutb'),
 
-  A('qoplon', 'Qor qoploni', 'im:a/animals/qor-qoploni.svg', 'tog', true),
+  A('qoplon', 'Qor qoploni', 'im:g/an-qoplon.webp', 'tog', true),
   A('burgut', 'Burgut', 'fe:eagle', 'tog', true),
-  A('arxar', 'Arxar', 'fe:ram', 'tog', true),
+  A('arxar', 'Arxar', 'im:g/an-arxar.webp', 'tog', true),
   A('qotos', 'Qoʻtos', 'fe:bison', 'tog'),
   A('lama', 'Lama', 'fe:llama', 'tog'),
 ];

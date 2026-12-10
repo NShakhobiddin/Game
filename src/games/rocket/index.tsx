@@ -3,7 +3,7 @@
  * Qiyin bosqichda (kamida 4 ta manzil ochilgach) oxirida viktorina bo'ladi.
  */
 import { useState } from 'preact/hooks';
-import { useGame, type GameDef } from '@/ui/game';
+import { useBackdrop, useGame, type GameDef } from '@/ui/game';
 import { Assemble } from './Assemble';
 import { Countdown } from './Countdown';
 import { DESTS, stickerOf, type Dest } from './data';
@@ -19,6 +19,7 @@ function Game() {
   const g = useGame();
   const [phase, setPhase] = useState<Phase>('asm');
   const [dest, setDest] = useState<Dest | null>(null);
+  useBackdrop(phase === 'asm' ? null : phase === 'count' ? 'bg-rocket-pad' : 'bg-space');
 
   const afterPlanet = () => {
     const opened = DESTS.filter((d) => g.has(stickerOf(d.id))).length;

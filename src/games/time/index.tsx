@@ -1,7 +1,7 @@
 /** Vaqt mashinasi: ortiqchasini top, allomalar topshiriqlari, vaqt chizig'i, bobo-buvi topshirig'i. */
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { later, mark, sample } from '@/platform/env';
-import { ModeMenu, useGame, type GameDef, type ModeDef } from '@/ui/game';
+import { ModeMenu, useBackdrop, useGame, type GameDef, type ModeDef } from '@/ui/game';
 import { Btn, Pic } from '@/ui/kit';
 import { awardUpTo, Choices, TapOrder, useSteps } from '@/ui/mech';
 import { BOBO_ASKS, cardOf, ERAS, habitTask, makeSky, makeSum, oddTask, timeline } from './data';
@@ -10,9 +10,9 @@ import './time.css';
 
 const MODES: ModeDef[] = [
   { id: 'odd', title: 'Ortiqchasini top', icon: 'fe:hourglass-not-done' },
-  { id: 'xor', title: 'Al-Xorazmiy hisobi', icon: 'im:a/time/xorazmiy.svg' },
-  { id: 'sino', title: 'Ibn Sino maslahati', icon: 'im:a/time/sino.svg' },
-  { id: 'ulug', title: 'Ulugʻbek yulduzlari', icon: 'im:a/time/ulugbek.svg' },
+  { id: 'xor', title: 'Al-Xorazmiy hisobi', icon: 'im:g/ti-xorazmiy.webp' },
+  { id: 'sino', title: 'Ibn Sino maslahati', icon: 'im:g/ti-sino.webp' },
+  { id: 'ulug', title: 'Ulugʻbek yulduzlari', icon: 'im:g/ti-ulugbek.webp' },
   { id: 'line', title: 'Vaqt chizigʻi', icon: 'fe:scroll' },
   { id: 'bobo', title: 'Bobomning bolaligi', icon: 'fe:old-man' },
 ];
@@ -26,6 +26,7 @@ function Odd() {
     g.finish();
   });
   const t = tasks[s.at]!;
+  useBackdrop(t.era.bg);
   const answers = t.options.filter((o) => o.odd).map((o) => o.id);
   useEffect(() => {
     g.say(answers.length > 1 ? 'odd.ask2' : 'odd.ask', { e: t.era.name });
@@ -59,6 +60,7 @@ function Odd() {
 
 function Xorazmiy() {
   const g = useGame();
+  useBackdrop('bg-era-baghdad');
   const sums = useMemo(() => Array.from({ length: 3 }, () => makeSum(g.level)), []);
   const s = useSteps(sums.length, () => {
     g.award('ti.xorazmiy');
@@ -111,6 +113,7 @@ function Xorazmiy() {
 
 function Sino() {
   const g = useGame();
+  useBackdrop('bg-era-bukhara');
   const tasks = useMemo(() => {
     const used: string[] = [];
     return Array.from({ length: 3 }, () => {
@@ -130,7 +133,7 @@ function Sino() {
   return (
     <div class="ti-wrap" key={s.at}>
       <div class="ti-era pop">
-        <Pic id={'im:a/time/sino.svg'} />
+        <Pic id={'im:g/ti-sino.webp'} />
         <b>Ibn Sino</b>
       </div>
       <Choices
@@ -151,6 +154,7 @@ function Sino() {
 
 function Ulugbek() {
   const g = useGame();
+  useBackdrop('bg-era-samarkand');
   const skies = useMemo(() => Array.from({ length: 3 }, () => makeSky(g.level)), []);
   const s = useSteps(skies.length, () => {
     g.award('ti.ulugbek');
@@ -209,6 +213,7 @@ function Line() {
 
 function Bobo() {
   const g = useGame();
+  useBackdrop('bg-era-grandpa');
   const ask = useMemo(() => BOBO_ASKS[g.data('bobo') % BOBO_ASKS.length]!, []);
   const [done, setDone] = useState(false);
   useEffect(() => {

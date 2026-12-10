@@ -18,6 +18,8 @@ export interface Bin {
   label: string;
   pic?: string;
   color?: string;
+  /** Uy kartasi orqasidagi manzara rasmi (masalan "im:g/th-forest.webp") */
+  bg?: string;
 }
 
 export interface SortItem extends Opt {
@@ -83,7 +85,7 @@ export function Sorter(p: SorterProps) {
         {p.bins.map((b) => (
           <div
             key={b.id}
-            class={`bin ${item && miss >= 2 && b.id === item.bin ? 'is-glow' : ''}`}
+            class={`bin ${b.bg ? 'bin--scene' : ''} ${item && miss >= 2 && b.id === item.bin ? 'is-glow' : ''}`}
             style={b.color ? { '--bin': b.color } : undefined}
             data-right={E2E && item && b.id === item.bin ? '1' : undefined}
             {...dnd.target(b.id)}
@@ -95,7 +97,8 @@ export function Sorter(p: SorterProps) {
               }
             }}
           >
-            {b.pic && (
+            {b.bg && <Pic id={b.bg} class="bin__bg" />}
+            {b.pic && !b.bg && (
               <span class="bin__pic">
                 <Pic id={b.pic} />
               </span>

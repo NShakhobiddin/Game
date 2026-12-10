@@ -12,36 +12,38 @@ export interface Era {
   /** Qachon bo'lgani (vaqt chizig'ida aytiladi) */
   when: string;
   pic: string;
+  /** Sahna foni (public/img/g) */
+  bg: string;
   items: Thing[];
 }
 
 export const ERAS: Era[] = [
   {
-    id: 'dino', name: 'Dinozavrlar davri', short: 'Dinozavrlar', when: 'Dinozavrlar – juda-juda qadimda, odamlardan oldin.', pic: 'fe:sauropod',
+    id: 'dino', bg: 'bg-forest', name: 'Dinozavrlar davri', short: 'Dinozavrlar', when: 'Dinozavrlar – juda-juda qadimda, odamlardan oldin.', pic: 'fe:sauropod',
     items: [T('Tirannozavr', 'fe:t-rex'), T('Braxiozavr', 'fe:sauropod'), T('Vulqon', 'fe:volcano'), T('Tuxum', 'fe:egg'), T('Palma', 'fe:palm-tree'), T('Tosh', 'fe:rock'), T('Kaltakesak', 'fe:lizard')],
   },
   {
-    id: 'gor', name: 'Gʻor odamlari', short: 'Gʻor odamlari', when: 'Gʻor odamlari – oʻn minglab yil oldin.', pic: 'fe:mammoth',
+    id: 'gor', bg: 'bg-era-cave', name: 'Gʻor odamlari', short: 'Gʻor odamlari', when: 'Gʻor odamlari – oʻn minglab yil oldin.', pic: 'fe:mammoth',
     items: [T('Mamont', 'fe:mammoth'), T('Gulxan', 'fe:fire'), T('Bolta', 'fe:axe'), T('Oʻq-yoy', 'fe:bow-and-arrow'), T('Oʻtin', 'fe:wood'), T('Chayla', 'fe:hut'), T('Goʻsht', 'fe:meat-on-bone')],
   },
   {
-    id: 'misr', name: 'Qadimgi Misr', short: 'Qadimgi Misr', when: 'Qadimgi Misr – toʻrt yarim ming yil oldin.', pic: 'im:a/time/piramida.svg',
+    id: 'misr', bg: 'bg-era-egypt', name: 'Qadimgi Misr', short: 'Qadimgi Misr', when: 'Qadimgi Misr – toʻrt yarim ming yil oldin.', pic: 'im:a/time/piramida.svg',
     items: [T('Piramida', 'im:a/time/piramida.svg'), T('Tuya', 'fe:camel'), T('Koʻza', 'fe:amphora'), T('Papirus', 'fe:scroll'), T('Yelkanli qayiq', 'fe:sailboat'), T('Mushuk', 'fe:cat'), T('Toj', 'fe:crown')],
   },
   {
-    id: 'bagdod', name: 'Al-Xorazmiy davri', short: 'Al-Xorazmiy', when: 'Al-Xorazmiy – ming ikki yuz yil oldin.', pic: 'fe:scroll',
+    id: 'bagdod', bg: 'bg-era-baghdad', name: 'Al-Xorazmiy davri', short: 'Al-Xorazmiy', when: 'Al-Xorazmiy – ming ikki yuz yil oldin.', pic: 'fe:scroll',
     items: [T('Choʻt', 'fe:abacus'), T('Qoʻlyozma', 'fe:scroll'), T('Pat qalam', 'fe:feather'), T('Moychiroq', 'fe:diya-lamp'), T('Tuya', 'fe:two-hump-camel'), T('Kitoblar', 'fe:books'), T('Sham', 'fe:candle')],
   },
   {
-    id: 'buxoro', name: 'Ibn Sino davri', short: 'Ibn Sino', when: 'Ibn Sino – ming yil oldin.', pic: 'fe:mosque',
+    id: 'buxoro', bg: 'bg-era-bukhara', name: 'Ibn Sino davri', short: 'Ibn Sino', when: 'Ibn Sino – ming yil oldin.', pic: 'fe:mosque',
     items: [T('Dorivor oʻt', 'fe:herb'), T('Asal', 'fe:honey-pot'), T('Choynak', 'fe:teapot'), T('Kitoblar', 'fe:books'), T('Madrasa', 'fe:mosque'), T('Sham', 'fe:candle'), T('Ot', 'fe:horse')],
   },
   {
-    id: 'samarqand', name: 'Ulugʻbek davri', short: 'Ulugʻbek', when: 'Ulugʻbek – olti yuz yil oldin.', pic: 'fe:milky-way',
+    id: 'samarqand', bg: 'bg-era-samarkand', name: 'Ulugʻbek davri', short: 'Ulugʻbek', when: 'Ulugʻbek – olti yuz yil oldin.', pic: 'fe:milky-way',
     items: [T('Yulduz', 'fe:star'), T('Oy', 'fe:crescent-moon'), T('Madrasa', 'fe:mosque'), T('Qoʻlyozma', 'fe:scroll'), T('Pat qalam', 'fe:feather'), T('Moychiroq', 'fe:diya-lamp'), T('Ot', 'fe:horse')],
   },
   {
-    id: 'bobo', name: 'Bobomning bolaligi', short: 'Bobom', when: 'Bobomning bolaligi – ellik yil oldin.', pic: 'fe:radio',
+    id: 'bobo', bg: 'bg-era-grandpa', name: 'Bobomning bolaligi', short: 'Bobom', when: 'Bobomning bolaligi – ellik yil oldin.', pic: 'fe:radio',
     items: [T('Radio', 'fe:radio'), T('Televizor', 'fe:television'), T('Telefon', 'fe:telephone'), T('Velosiped', 'fe:bicycle'), T('Toʻp', 'fe:soccer-ball'), T('Varrak', 'fe:kite'), T('Kitoblar', 'fe:books')],
   },
 ];

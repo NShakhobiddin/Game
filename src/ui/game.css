@@ -2,6 +2,38 @@
   background: linear-gradient(180deg, #fff 0%, var(--sea-light) 46%); /* eski WebView uchun */
   background: linear-gradient(180deg, color-mix(in srgb, var(--g) 22%, #fff) 0%, var(--sea-light) 46%);
 }
+.game__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 100%;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease-out;
+}
+.game__bg.is-in {
+  opacity: 1;
+}
+.game__top,
+.game > .bubble {
+  position: relative;
+}
+/* Rasmli fonda sarlavha va nuqtalar o'qilishi uchun yarim shaffof taglik */
+.game.has-bg .game__title {
+  flex: 0 1 auto;
+  margin-right: auto;
+  padding: 0.35rem 0.75rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0.15rem 0 rgba(27, 36, 64, 0.12);
+}
+.game.has-bg .game__dots .dots {
+  padding: 0.3rem 0.45rem;
+  border-radius: 1rem;
+  background: rgba(27, 36, 64, 0.32);
+}
 .game__top {
   display: flex;
   align-items: center;

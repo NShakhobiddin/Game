@@ -167,9 +167,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Xarita foni",
+   "use": "Xarita foni (src/screens/Map.tsx)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: calm turquoise sea with soft waves, a few small clouds and a pale sun at the top; large empty area in the middle. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-rocket-pad",
@@ -179,9 +179,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Raketa: uchirish maydoni",
+   "use": "Raketa: teskari sanash",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: a launch pad at dawn with a service tower on the left, distant hills, pink-blue sky; empty centre for the rocket. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-space",
@@ -191,9 +191,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Raketa: koinot",
+   "use": "Raketa: manzil, parvoz, sayyora",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: deep navy space with soft stars and a faint nebula; no planets; empty centre. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-farm",
@@ -203,9 +203,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Hayvonlar: ferma",
+   "use": "Hayvonlar: \"Ferma\" uy kartasi (th-farm.webp)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: an Uzbek village farmyard with a clay-walled barn, a haystack, a wooden fence and poplar trees; empty foreground. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-forest",
@@ -215,9 +215,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Hayvonlar: o'rmon",
+   "use": "Hayvonlar: \"O'rmon\" kartasi (th-forest.webp); Vaqt mashinasi: dinozavrlar davri",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: a sunny mixed forest clearing with a stream; empty foreground. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-desert",
@@ -227,9 +227,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Hayvonlar: cho'l",
+   "use": "Hayvonlar: \"Cho'l\" kartasi (th-desert.webp)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: the Kyzylkum desert with sand dunes, saxaul bushes and a hot pale sky; empty foreground. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-ocean",
@@ -239,9 +239,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Hayvonlar: okean",
+   "use": "Hayvonlar: \"Okean\" kartasi (th-ocean.webp)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: underwater ocean scene with light rays, corals at the bottom corners; empty centre. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-polar",
@@ -251,9 +251,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Hayvonlar: qutb",
+   "use": "Hayvonlar: \"Qutb\" kartasi (th-polar.webp)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: polar ice floes on a cold blue sea with soft aurora in the sky; empty foreground. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-mountain",
@@ -263,9 +263,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Hayvonlar: tog'",
+   "use": "Hayvonlar: \"Tog'\" kartasi (th-mountain.webp)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: Tian Shan mountains with snowy peaks, juniper trees and alpine meadow; empty foreground. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-dig",
@@ -275,9 +275,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Dinozavr: qazish joyi",
+   "use": "Kichik paleontolog: butun o'yin",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: a desert paleontology dig site with a tent, shovels and layered red-orange cliffs; large empty sandy area in the middle. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-build",
@@ -287,9 +287,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Qurilish maydoni",
+   "use": "Qurilish maydoni: butun o'yin",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: a construction site fence with city skyline far behind, blue sky; large empty ground in the foreground. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-stage",
@@ -299,9 +299,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Musiqa: sahna",
+   "use": "Cholg'ular orkestri: butun o'yin",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: a cosy theatre stage with warm wooden floor, burgundy curtains with a simple ikat-inspired pattern border and soft spotlights; empty centre. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-era-cave",
@@ -311,9 +311,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Vaqt: g'or odamlari",
+   "use": "Vaqt mashinasi: g'or odamlari",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: a prehistoric valley with a cave entrance, a campfire place and a mammoth silhouette far away; empty foreground. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-era-egypt",
@@ -323,9 +323,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Vaqt: Qadimgi Misr",
+   "use": "Vaqt mashinasi: Qadimgi Misr",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: the Nile river bank with palm trees and three pyramids in the distance at golden hour; empty foreground. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-era-baghdad",
@@ -335,9 +335,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Vaqt: Al-Xorazmiy davri",
+   "use": "Vaqt mashinasi: Al-Xorazmiy davri va hisobi",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: a medieval library room with arched niches full of scrolls and books, a low desk with an inkwell, warm lamp light; empty centre. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-era-bukhara",
@@ -347,9 +347,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Vaqt: Ibn Sino davri",
+   "use": "Vaqt mashinasi: Ibn Sino davri va maslahati",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: an old Bukhara courtyard with brick arches, a herb garden and clay jars; empty centre. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-era-samarkand",
@@ -359,9 +359,9 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Vaqt: Ulug'bek davri",
+   "use": "Vaqt mashinasi: Ulug'bek davri va yulduzlar",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: a night view of a Samarkand observatory with a turquoise dome under a sky full of stars; empty foreground. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-era-grandpa",
@@ -371,201 +371,201 @@
    "transparent": false,
    "tool": "chatgpt",
    "priority": 2,
-   "use": "Sahna foni: Vaqt: bobomning bolaligi",
+   "use": "Vaqt mashinasi: bobomning bolaligi",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Vertical 9:16 background scene, no characters, no animals unless stated: a 1970s Uzbek courtyard with a grapevine pergola, a tapchan wooden daybed, an old radio and a bicycle; empty centre. Low contrast so that game objects on top stay readable.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "mu-dutor",
    "group": "predmet",
    "file": "public/img/g/mu-dutor.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker mu.dutor (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: an Uzbek dutor: two-stringed lute with a pear-shaped mulberry-wood body and a very long thin neck.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "mu-rubob",
    "group": "predmet",
    "file": "public/img/g/mu-rubob.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker mu.rubob (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: an Uzbek rubob: plucked lute with a deep round body covered with skin, a long neck and a curved-back pegbox.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "mu-gijjak",
    "group": "predmet",
    "file": "public/img/g/mu-gijjak.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker mu.gijjak (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: an Uzbek gijjak: small spike fiddle with a round body and a bow.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "mu-chang",
    "group": "predmet",
    "file": "public/img/g/mu-chang.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker mu.chang (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: an Uzbek chang: trapezoid hammered dulcimer with many strings and two thin sticks.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "mu-nay",
    "group": "predmet",
    "file": "public/img/g/mu-nay.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker mu.nay (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: an Uzbek nay: side-blown wooden flute with finger holes.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "mu-surnay",
    "group": "predmet",
    "file": "public/img/g/mu-surnay.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker mu.surnay (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: an Uzbek surnay: wooden double-reed pipe with a flared bell.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "mu-karnay",
    "group": "predmet",
    "file": "public/img/g/mu-karnay.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker mu.karnay (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: an Uzbek karnay: very long straight brass trumpet with a wide bell.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "mu-doira",
    "group": "predmet",
    "file": "public/img/g/mu-doira.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker mu.doira (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: an Uzbek doira: round frame drum with metal rings inside the rim.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "an-jayron",
    "group": "predmet",
    "file": "public/img/g/an-jayron.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker an.jayron (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: a goitered gazelle (jayran) standing in the steppe, slim, sandy coat, white belly, lyre-shaped horns.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "an-qoplon",
    "group": "predmet",
    "file": "public/img/g/an-qoplon.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker an.qoplon (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: a snow leopard sitting on a rock, thick pale-grey fur with dark rosettes, very long fluffy tail.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "an-bugu",
    "group": "predmet",
    "file": "public/img/g/an-bugu.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker an.bugu (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: a Bukhara deer (Bactrian deer) stag with antlers in riverside tugai reeds.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "an-arxar",
    "group": "predmet",
    "file": "public/img/g/an-arxar.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker an.arxar (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: an argali mountain sheep ram with huge spiral horns on a rocky slope.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "an-toshbaqa",
    "group": "predmet",
    "file": "public/img/g/an-toshbaqa.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker an.toshbaqa (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: a Central Asian steppe tortoise with a domed yellow-brown shell.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "ti-xorazmiy",
    "group": "predmet",
    "file": "public/img/g/ti-xorazmiy.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker ti.xorazmiy (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: a stylised (not realistic portrait) medieval scholar in a turban and robe writing numbers shapes on a scroll, kind face, respectful depiction.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "ti-sino",
    "group": "predmet",
    "file": "public/img/g/ti-sino.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker ti.sino (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: a stylised (not realistic portrait) medieval physician in a turban and robe holding a book and a sprig of herbs, kind face, respectful depiction.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "ti-ulugbek",
    "group": "predmet",
    "file": "public/img/g/ti-ulugbek.webp",
-   "size": "512x512",
+   "size": "320x320 (chetlari kesilib, kvadratga markazlangan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Stiker ti.ulugbek (hozir o'z vektor rasmimiz; AI varianti yaxshiroq chiqsa almashtiriladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Single centered subject isolated on transparent background: a stylised (not realistic portrait) medieval astronomer in a turban and robe pointing at the stars beside an astrolabe, kind face, respectful depiction.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "promo-video",
@@ -582,14 +582,14 @@
   {
    "id": "promo-wide",
    "group": "promo",
-   "file": "public/img/g/promo-wide.webp",
+   "file": "brand/ai/promo-wide.webp",
    "size": "1280x720",
    "transparent": false,
    "tool": "chatgpt",
    "priority": 3,
    "use": "Kanal muqovasi (hozir brand/png/hudhud-promo-1280x720.png ishlatiladi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. Wide 16:9 scene: a friendly hoopoe bird mascot: round orange body, cream belly, black-and-white striped wings, fan crest of five orange feathers with black tips, long thin dark curved beak, big kind eye standing on the left, turquoise sea with six small themed islands (rocket, dinosaur, globe, fire engine, drum, robot) on the right, big soft sun. Empty space at top right for a title.",
-   "status": "todo"
+   "status": "approved"
   }
  ]
 }

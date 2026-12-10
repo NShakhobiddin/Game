@@ -62,7 +62,7 @@
   flex: 1;
   min-height: 0;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   align-content: start;
   gap: 0.6rem;
   padding: 0.3rem 0.9rem 1rem;
@@ -70,7 +70,7 @@
   scrollbar-width: none;
 }
 .album__grid--4 {
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.5rem;
 }
 .stk {
@@ -96,6 +96,15 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+/* Uzun nomlar ("Choʻl toshbaqasi") ikki qatorga bo'linadi */
+.album__grid--4 .stk__name {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  white-space: normal;
+  text-align: center;
+  font-size: 0.8rem;
 }
 .stk.is-got {
   background: #fff;

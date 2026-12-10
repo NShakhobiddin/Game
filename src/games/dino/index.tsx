@@ -5,7 +5,7 @@ import { DINOS as ART, type BonePart } from '../../../art/lib/dinos.mjs';
 import { sfx, tone } from '@/platform/audio';
 import { E2E, later, mark, shuffle } from '@/platform/env';
 import { haptic } from '@/platform/haptics';
-import { useGame, type GameDef } from '@/ui/game';
+import { useBackdrop, useGame, type GameDef } from '@/ui/game';
 import { Btn, HintHand, Pic } from '@/ui/kit';
 import { Choices } from '@/ui/mech';
 import { tap } from '@/ui/tap';
@@ -495,6 +495,7 @@ function Diet(p: { d: Dino; onNext: () => void }) {
 
 function Game() {
   const g = useGame();
+  useBackdrop('bg-dig');
   // ?dino=<id> — ko'rib chiqish uchun (demo rejimi)
   const d = useMemo(() => DINO_LIST.find((x) => x.id === new URLSearchParams(location.search).get('dino')) ?? nextDino(g.has), []);
   const parts = ART[d.id]!.parts;

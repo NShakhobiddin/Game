@@ -233,6 +233,39 @@
 .sorter__bins--4 .bin {
   min-height: 7.2rem;
 }
+/* Manzarali uy: rasm butun kartani egallaydi, nomi oq taglikda */
+.bin--scene {
+  justify-content: flex-end;
+  overflow: hidden;
+  background: var(--bin);
+}
+.bin--scene .bin__bg {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.bin--scene .bin__label {
+  position: relative;
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.8rem;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 0.12rem 0 rgba(27, 36, 64, 0.15);
+}
+.bin--scene .bin__got {
+  position: relative;
+}
+.bin--scene::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 0.22rem var(--bin);
+  pointer-events: none;
+}
 .bin.is-open {
   transform: scale(1.02);
 }

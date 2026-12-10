@@ -4,7 +4,7 @@ import { MACHINES } from '../../../art/lib/machines.mjs';
 import { sfx, tone } from '@/platform/audio';
 import { later, mark } from '@/platform/env';
 import { haptic } from '@/platform/haptics';
-import { ModeMenu, useGame, type GameDef, type ModeDef } from '@/ui/game';
+import { ModeMenu, useBackdrop, useGame, type GameDef, type ModeDef } from '@/ui/game';
 import { HintHand } from '@/ui/kit';
 import { awardUpTo, Choices, TapOrder } from '@/ui/mech';
 import { tap } from '@/ui/tap';
@@ -337,6 +337,7 @@ function ProjectGame({ id }: { id: ProjectId }) {
 
 function Game() {
   const [mode, setMode] = useState<string | null>(null);
+  useBackdrop('bg-build');
   if (!mode) return <ModeMenu modes={MODES} onPick={setMode} />;
   return <ProjectGame id={mode as ProjectId} />;
 }

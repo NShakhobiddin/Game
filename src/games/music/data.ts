@@ -14,14 +14,14 @@ export interface Instr {
 }
 
 export const INSTRS: Instr[] = [
-  { id: 'dutor', name: 'dutor', pic: 'im:a/music/dutor.svg', family: 'torli', intro: 'Bu – dutor. Uning ikkita tori bor.' },
-  { id: 'rubob', name: 'rubob', pic: 'im:a/music/rubob.svg', family: 'torli', intro: 'Bu – rubob. Uning ovozi jarangdor.' },
-  { id: 'gijjak', name: 'gʻijjak', pic: 'im:a/music/gijjak.svg', family: 'torli', intro: 'Bu – gʻijjak. U kamon bilan chalinadi.' },
-  { id: 'chang', name: 'chang', pic: 'im:a/music/chang.svg', family: 'torli', intro: 'Bu – chang. U ikkita choʻp bilan chalinadi.' },
-  { id: 'nay', name: 'nay', pic: 'im:a/music/nay.svg', family: 'puflama', intro: 'Bu – nay. Unga puflab chalinadi.' },
-  { id: 'surnay', name: 'surnay', pic: 'im:a/music/surnay.svg', family: 'puflama', intro: 'Bu – surnay. Uning ovozi toʻylarda yangraydi.' },
-  { id: 'karnay', name: 'karnay', pic: 'im:a/music/karnay.svg', family: 'puflama', intro: 'Bu – karnay. U juda uzun, ovozi esa baland!' },
-  { id: 'doira', name: 'doira', pic: 'im:a/music/doira.svg', family: 'zarbli', intro: 'Bu – doira. U barmoqlar bilan chalinadi.' },
+  { id: 'dutor', name: 'dutor', pic: 'im:g/mu-dutor.webp', family: 'torli', intro: 'Bu – dutor. Uning ikkita tori bor.' },
+  { id: 'rubob', name: 'rubob', pic: 'im:g/mu-rubob.webp', family: 'torli', intro: 'Bu – rubob. Uning ovozi jarangdor.' },
+  { id: 'gijjak', name: 'gʻijjak', pic: 'im:g/mu-gijjak.webp', family: 'torli', intro: 'Bu – gʻijjak. U kamon bilan chalinadi.' },
+  { id: 'chang', name: 'chang', pic: 'im:g/mu-chang.webp', family: 'torli', intro: 'Bu – chang. U ikkita choʻp bilan chalinadi.' },
+  { id: 'nay', name: 'nay', pic: 'im:g/mu-nay.webp', family: 'puflama', intro: 'Bu – nay. Unga puflab chalinadi.' },
+  { id: 'surnay', name: 'surnay', pic: 'im:g/mu-surnay.webp', family: 'puflama', intro: 'Bu – surnay. Uning ovozi toʻylarda yangraydi.' },
+  { id: 'karnay', name: 'karnay', pic: 'im:g/mu-karnay.webp', family: 'puflama', intro: 'Bu – karnay. U juda uzun, ovozi esa baland!' },
+  { id: 'doira', name: 'doira', pic: 'im:g/mu-doira.webp', family: 'zarbli', intro: 'Bu – doira. U barmoqlar bilan chalinadi.' },
   { id: 'pianino', name: 'pianino', pic: 'fe:musical-keyboard', family: 'klavishli', intro: 'Bu – pianino. Unda oq va qora klavishlar bor.' },
   { id: 'skripka', name: 'skripka', pic: 'fe:violin', family: 'torli', intro: 'Bu – skripka. U kamon bilan chalinadi.' },
   { id: 'baraban', name: 'baraban', pic: 'fe:drum', family: 'zarbli', intro: 'Bu – baraban. U tayoqchalar bilan chalinadi.' },

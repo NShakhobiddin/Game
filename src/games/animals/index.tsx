@@ -20,7 +20,7 @@ function Sort() {
   const [firstTry] = useState<string[]>([]);
   return (
     <Sorter
-      bins={round.habitats.map((h) => ({ id: h.id, label: h.name, pic: h.pic, color: h.color }))}
+      bins={round.habitats.map((h) => ({ id: h.id, label: h.name, pic: h.pic, color: h.color, bg: h.bg }))}
       items={round.animals.map((a) => ({ id: a.id, pic: a.pic, label: a.name, bin: a.home }))}
       skill="mantiq"
       onShow={(it) => g.say('sort.who', { a: it.label! })}

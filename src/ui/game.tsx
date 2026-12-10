@@ -15,7 +15,7 @@ import { haptic } from '@/platform/haptics';
 import { tg } from '@/platform/telegram';
 import { GAME_LOADERS } from '@/games';
 import { Bubble, Hudhud, type Mood } from './Hudhud';
-import { Btn, Confetti, Dots, HintHand, Pic } from './kit';
+import { Btn, Confetti, Dots, HintHand, Pic, picUrl } from './kit';
 import './game.css';
 
 export interface GameDef {
@@ -50,6 +50,8 @@ export interface GameApi {
   setData: (name: string, value: number) => void;
   has: (stickerId: string) => boolean;
   home: () => void;
+  /** Butun ekran orqasidagi sahna foni: `public/img/g/<nom>.webp`. null - fon yo'q. Odatda `useBackdrop` orqali. */
+  backdrop: (name: string | null) => void;
 }
 
 const Ctx = createContext<GameApi | null>(null);
@@ -58,6 +60,15 @@ export function useGame(): GameApi {
   const g = useContext(Ctx);
   if (!g) throw new Error('useGame: GameShell ichida emas');
   return g;
+}
+
+/** Komponent ko'rinib turganda ekran orqasiga sahna fonini qo'yadi. */
+export function useBackdrop(name: string | null): void {
+  const g = useGame();
+  useEffect(() => {
+    g.backdrop(name);
+    return () => g.backdrop(null);
+  }, [name]);
 }
 
 interface Line {
@@ -73,6 +84,7 @@ export function GameShell(p: { id: GameId; journey: boolean; onExit: () => void;
   const [round, setRound] = useState(0);
   const [line, setLine] = useState<Line>({ id: 'loading', text: t('loading'), mood: 'think' });
   const [prog, setProg] = useState<{ done: number; total: number } | null>(null);
+  const [bg, setBg] = useState<string | null>(null);
   const [win, setWin] = useState<{ stickers: string[]; again?: () => void } | null>(null);
   const pending = useRef<string[]>([]);
   const level = useMemo<Level>(() => S.gameState(p.id).lvl, [p.id, round]);
@@ -130,6 +142,7 @@ export function GameShell(p: { id: GameId; journey: boolean; onExit: () => void;
       setData: (name, value) => S.setGameData(p.id, name, value),
       has: (id) => S.stickers.value.has(id),
       home: p.onExit,
+      backdrop: setBg,
     };
   }, [def, level, p.id, p.journey, p.onExit, prof?.age, prof?.name]);
 
@@ -144,7 +157,18 @@ export function GameShell(p: { id: GameId; journey: boolean; onExit: () => void;
 
   const Game = def?.Game;
   return (
-    <div class="screen game" style={{ '--g': meta.color, '--gd': meta.dark }} data-game={p.id} data-level={level}>
+    <div class={`screen game ${bg ? 'has-bg' : ''}`} style={{ '--g': meta.color, '--gd': meta.dark }} data-game={p.id} data-level={level} data-bg={bg ?? undefined}>
+      {bg && (
+        <img
+          key={bg}
+          class="game__bg"
+          src={picUrl(`im:g/${bg}.webp`)}
+          alt=""
+          draggable={false}
+          decoding="async"
+          onLoad={(e) => e.currentTarget.classList.add('is-in')}
+        />
+      )}
       <div class="game__top">
         <Btn round kind="white" icon="home" label="Xarita" onTap={p.onExit} testid="home" />
         <div class="game__title">{meta.title}</div>

@@ -2,7 +2,12 @@
 
 ## Hozirgi holat
 
-**2026-yil 10-dekabr:** Hudhud namuna varag'i va 12 ta orol tayyor (buyurtmachi yaratdi). Orollar xaritada ishlatilmoqda: `public/img/g/isle-*.webp` (400 px, shaffof chetlari kesilgan, jami 432 KB). Rasm yuklanmasa, xaritada oddiy vektor orol ko'rinadi. Namuna varag'i: `assets/ai/hudhud-sheet.webp`. Navbatdagi: 2-navbat (sahna fonlari).
+**2026-yil 10-dekabr:** rejadagi 49 ta rasmdan 48 tasi tayyor (buyurtmachi yaratdi), faqat targ'ibot videosi qoldi. Qayerda ishlatilgani `assets/manifest.json` dagi `use` maydonida.
+- **12 ta orol** — xaritada (`public/img/g/isle-*.webp`, 400 px). Yuklanmasa, oddiy vektor orol ko'rinadi.
+- **18 ta sahna foni** — xaritada va 6 ta o'yinda butun ekran orqasida (`useBackdrop`): raketa, paleontolog, qurilish, orkestr, vaqt mashinasining har bir davri. Hayvonlar muhitlari saralash kartalarida kichik nusxa (`th-*.webp`, 300×400).
+- **16 ta predmet** — milliy cholg'ular, O'zbekiston hayvonlari va allomalar: o'yinlarda va albom kartalarida (320 px).
+- **Keng muqova** — `brand/ai/promo-wide.webp`, Telegram uchun JPG: `brand/png/hudhud-kanal-1280x720.jpg`, `brand/png/hudhud-muqova-ai-640x360.jpg`.
+- **Hudhud namuna varag'i** — `assets/ai/hudhud-sheet.webp`. Keyingi qadam: 6 ta pozani alohida shaffof faylda yaratib, ilovadagi Hudhudni almashtirish.
 
 v1.0 da ilovadagi **hamma rasm tayyor va ishlaydi**, lekin ular sun'iy intellekt bilan emas, ikki yo'l bilan qilingan:
 - **Fluent Emoji Flat** (Microsoft, MIT litsenziyasi): 228 ta rasmcha.

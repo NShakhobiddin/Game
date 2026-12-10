@@ -41,7 +41,7 @@ export function MapScreen() {
   const text = next ? t(done.length ? 'map.journeyNext' : 'map.journey') : t('map.journeyDone');
 
   return (
-    <div class="screen map">
+    <div class="screen map" style={{ '--map-bg': `url(${picUrl('im:g/bg-map.webp')})` }}>
       <div class="map__top">
         <button type="button" class="me" data-testid="me" {...tap(() => many && go({ name: 'who' }), { sound: many ? 'tap' : false })}>
           <span class="me__pic">{prof && <Pic id={prof.avatar} />}</span>

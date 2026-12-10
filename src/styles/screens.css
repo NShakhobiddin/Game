@@ -320,6 +320,12 @@
     radial-gradient(50% 14% at 85% 86%, rgba(255, 255, 255, 0.3), transparent 70%),
     linear-gradient(180deg, #a5e3ea 0%, #7fd3de 100%);
 }
+/* AI dengiz rasmi: yuklanguncha yuqoridagi gradient ko'rinadi */
+.map {
+  background:
+    var(--map-bg) 50% 100% / cover no-repeat,
+    linear-gradient(180deg, #a5e3ea 0%, #7fd3de 100%);
+}
 .map__top {
   display: flex;
   align-items: center;

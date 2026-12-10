@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { sfx } from '@/platform/audio';
 import { later, mark } from '@/platform/env';
 import { haptic } from '@/platform/haptics';
-import { ModeMenu, useGame, type GameDef, type ModeDef } from '@/ui/game';
+import { ModeMenu, useBackdrop, useGame, type GameDef, type ModeDef } from '@/ui/game';
 import { Btn, HintHand, Icon, Pic } from '@/ui/kit';
 import { awardUpTo, Choices, Sorter, useSteps } from '@/ui/mech';
 import { tap } from '@/ui/tap';
@@ -15,7 +15,7 @@ import './music.css';
 const MODES: ModeDef[] = [
   { id: 'free', title: 'Erkin orkestr', icon: 'fe:musical-notes' },
   { id: 'guess', title: 'Tovushidan top', icon: 'fe:ear' },
-  { id: 'rhythm', title: 'Doira ritmi', icon: 'im:a/music/doira.svg' },
+  { id: 'rhythm', title: 'Doira ritmi', icon: 'im:g/mu-doira.webp' },
   { id: 'family', title: 'Cholgʻular oilasi', icon: 'fe:violin', minLevel: 2 },
 ];
 
@@ -262,7 +262,7 @@ function Rhythm() {
       </div>
       <div class={`mu-doira ${state === 'play' ? 'is-play' : ''}`}>
         <button type="button" class={`mu-doira__rim ${lit?.b === 'bak' ? 'is-lit' : ''} ${guide && want === 'bak' ? 'is-want' : ''}`} data-testid="bak" {...tap(() => strike('bak'), { sound: false, haptic: false })}>
-          <Pic id={'im:a/music/doira.svg'} />
+          <Pic id={'im:g/mu-doira.webp'} />
           <i class="mu-doira__tag" data-right={mark(want === 'bak')}>
             bak
           </i>
@@ -309,6 +309,7 @@ const cap = (t: string): string => t.charAt(0).toUpperCase() + t.slice(1);
 
 function Game() {
   const [mode, setMode] = useState<string | null>(null);
+  useBackdrop('bg-stage');
   if (!mode) return <ModeMenu modes={MODES} onPick={setMode} />;
   if (mode === 'free') return <Free />;
   if (mode === 'guess') return <Guess />;

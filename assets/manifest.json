@@ -6,158 +6,158 @@
   {
    "id": "hudhud-sheet",
    "group": "hudhud",
-   "file": "public/img/g/hudhud-sheet.webp",
+   "file": "assets/ai/hudhud-sheet.webp",
    "size": "1536x1024",
    "transparent": false,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Namuna varag'i: keyingi barcha rasmlarga uslub namunasi (ilovaga qo'yilmaydi)",
    "prompt": "Character model sheet of a friendly hoopoe bird mascot: round orange body, cream belly, black-and-white striped wings, fan crest of five orange feathers with black tips, long thin dark curved beak, big kind eye. Six poses in a 3x2 grid on plain cream background: waving hello, thinking with wing on chin, jumping with joy, pointing with wing, sleeping with a tiny night cap, flying.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-rocket",
    "group": "orol",
    "file": "public/img/g/isle-rocket.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Koinot oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small rocky island with a launch pad, a friendly red-and-white rocket, a round observatory dome and tiny stars around. Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-passport",
    "group": "orol",
    "file": "public/img/g/isle-passport.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Bayroqlar oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small green island with a big globe on a stand, a suitcase and five blank colourful pennants on poles (no real flags). Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-hello",
    "group": "orol",
    "file": "public/img/g/isle-hello.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Tillar oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small island with a striped lighthouse and three empty colourful speech bubbles floating above it. Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-dino",
    "group": "orol",
    "file": "public/img/g/isle-dino.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Dinozavrlar oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small jungle island with a smoking friendly volcano, big ferns, a giant three-toed footprint and a half-buried dinosaur skeleton. Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-xray",
    "group": "orol",
    "file": "public/img/g/isle-xray.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Tana oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small island with a cheerful white clinic building with a red heart sign, a stethoscope and an apple tree. Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-rescue",
    "group": "orol",
    "file": "public/img/g/isle-rescue.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Mashinalar oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small city island with a fire station, a red fire engine, a traffic light and a zebra crossing. Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-build",
    "group": "orol",
    "file": "public/img/g/isle-build.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Texnika oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small island construction site with a yellow tower crane, a yellow excavator, a pile of sand and an unfinished brick house. Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-time",
    "group": "orol",
    "file": "public/img/g/isle-time.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Tarix oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small desert island with a sandstone pyramid, a turquoise ribbed Samarkand-style dome with tiled portal, and a large hourglass. Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-robot",
    "group": "orol",
    "file": "public/img/g/isle-robot.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Kodlash oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small island shaped like a square grid of tiles with a winding path, a cute boxy purple robot and its tiny house with an antenna. Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-animals",
    "group": "orol",
    "file": "public/img/g/isle-animals.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Hayvonlar oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small island divided into a tiny forest, a sandy dune and a pond, with a lion cub, a camel and a duck. Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-weather",
    "group": "orol",
    "file": "public/img/g/isle-weather.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Tabiat oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small meadow island, half sunny and half under a soft rain cloud, with a rainbow between them and a weather vane. Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "isle-music",
    "group": "orol",
    "file": "public/img/g/isle-music.webp",
-   "size": "640x640",
+   "size": "400px (asli 640x640, shaffof chetlari kesilgan)",
    "transparent": true,
    "tool": "chatgpt",
    "priority": 1,
    "use": "Xarita: Musiqa oroli (src/screens/Map.tsx, orol rasmi)",
    "prompt": "Flat vector children's book illustration, soft rounded shapes, warm friendly palette, clean shapes without harsh outlines, gentle flat shading, no text, no letters, no numbers, consistent style. A floating cartoon island seen from a slight top-down angle, isolated on transparent background: a small island with a round open-air stage, an Uzbek doira frame drum, a long-necked dutor lute and floating music notes shapes. Sea-teal water ring around the shore.",
-   "status": "todo"
+   "status": "approved"
   },
   {
    "id": "bg-map",

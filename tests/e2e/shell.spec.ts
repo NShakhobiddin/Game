@@ -103,3 +103,18 @@ test("maxfiylik sahifasi va litsenziyalar ochiladi", async ({ page }) => {
   expect(res.ok()).toBe(true);
   expect(await res.text()).toContain('Fluent Emoji');
 });
+
+test("xarita: orol rasmlari yuklanadi, yuklanmasa oddiy orol ko'rinadi", async ({ page }) => {
+  const errors = watchErrors(page);
+  await page.goto('?e2e=1&demo=6');
+  await expect(page.locator('[data-testid="isle-rocket"] .isle__art.is-ok')).toBeVisible();
+  await expect(page.locator('[data-testid="isle-rocket"] .isle__stub')).toHaveCount(0);
+
+  const off = await page.context().newPage();
+  await off.route('**/img/g/**', (r) => r.abort());
+  await off.goto('?e2e=1&demo=6');
+  await expect(off.locator('[data-testid="isle-rocket"] .isle__art.is-fail')).toBeVisible();
+  await expect(off.locator('[data-testid="isle-rocket"] .isle__stub')).toBeVisible();
+  await expect(off.locator('[data-testid="isle-rocket"] .isle__img')).toHaveCount(0);
+  expect(errors).toEqual([]);
+});

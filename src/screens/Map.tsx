@@ -8,7 +8,7 @@ import * as S from '@/core/state';
 import { sfx } from '@/platform/audio';
 import { tg } from '@/platform/telegram';
 import { Hudhud } from '@/ui/Hudhud';
-import { Btn, HintHand, Icon, Pic } from '@/ui/kit';
+import { Btn, HintHand, Icon, Pic, picUrl } from '@/ui/kit';
 import { tap } from '@/ui/tap';
 
 const PER_PAGE = 6;
@@ -98,7 +98,7 @@ export function MapScreen() {
         {Array.from({ length: PAGES }, (_, pi) => (
           <div class="isles__page">
             {GAMES.slice(pi * PER_PAGE, (pi + 1) * PER_PAGE).map((g, i) => (
-              <Isle g={g} have={S.stickerCount(g.key, got)} best={g.id === next} index={i} />
+              <Isle g={g} have={S.stickerCount(g.key, got)} best={g.id === next} index={i} lazy={pi > 0} />
             ))}
           </div>
         ))}
@@ -119,9 +119,11 @@ export function MapScreen() {
   );
 }
 
-function Isle(p: { g: GameMeta; have: number; best: boolean; index: number }) {
+function Isle(p: { g: GameMeta; have: number; best: boolean; index: number; lazy: boolean }) {
   const { g } = p;
   const full = p.have >= g.stickers;
+  // Rasm yuklanguncha (yoki yuklanmasa) oddiy vektor orol ko'rinib turadi
+  const [art, setArt] = useState<'wait' | 'ok' | 'fail'>('wait');
   return (
     <button
       type="button"
@@ -130,16 +132,32 @@ function Isle(p: { g: GameMeta; have: number; best: boolean; index: number }) {
       data-testid={`isle-${g.id}`}
       {...tap(() => openGame(g.id, false), { sound: 'open' })}
     >
-      <span class="isle__art">
-        <svg viewBox="0 0 160 112" class="isle__land" aria-hidden="true">
-          <ellipse cx="80" cy="92" rx="76" ry="17" fill="#fff" opacity=".55" />
-          <ellipse cx="80" cy="88" rx="64" ry="15" fill="#F8DFA9" />
-          <path d="M22 86c0-26 26-42 58-42s58 16 58 42c0 5-26 9-58 9s-58-4-58-9z" fill="var(--g)" />
-          <path d="M34 74c6-14 24-22 46-22" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".35" />
-        </svg>
-        <span class="isle__icon">
-          <Pic id={g.icon} />
-        </span>
+      <span class={`isle__art is-${art}`}>
+        {art !== 'ok' && (
+          <span class="isle__stub">
+            <svg viewBox="0 0 160 112" class="isle__land" aria-hidden="true">
+              <ellipse cx="80" cy="92" rx="76" ry="17" fill="#fff" opacity=".55" />
+              <ellipse cx="80" cy="88" rx="64" ry="15" fill="#F8DFA9" />
+              <path d="M22 86c0-26 26-42 58-42s58 16 58 42c0 5-26 9-58 9s-58-4-58-9z" fill="var(--g)" />
+              <path d="M34 74c6-14 24-22 46-22" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".35" />
+            </svg>
+            <span class="isle__icon">
+              <Pic id={g.icon} />
+            </span>
+          </span>
+        )}
+        {art !== 'fail' && (
+          <img
+            class="isle__img"
+            src={picUrl(`im:g/isle-${g.id}.webp`)}
+            alt=""
+            draggable={false}
+            decoding="async"
+            loading={p.lazy ? 'lazy' : 'eager'}
+            onLoad={() => setArt('ok')}
+            onError={() => setArt('fail')}
+          />
+        )}
       </span>
       <span class="isle__label">
         <b>{g.short}</b>

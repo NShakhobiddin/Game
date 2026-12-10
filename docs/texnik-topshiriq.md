@@ -593,10 +593,10 @@ Har bir bosqich oxirida: commit, push, Pages'dagi yangilanish va buyurtmachiga q
 | M0. Asos | ✅ Tayyor | Loyiha, Telegram o'rami, saqlash, router, dizayn tizimi, statistika, CI |
 | M1. Ilova qobig'i | ✅ Tayyor | Ro'yxatdan o'tish, 4 tagacha profil, xarita, Bugungi sayohat, albom, darvoza, ota-ona oynasi (10 blok), vaqt nazorati |
 | M2–M4. 12 ta o'yin | ✅ Tayyor | Har biri 3 bosqichda; 138 ta stiker; 451 ta gap |
-| M5. Grafika | ⏸ Qisman | AI rasmlar yaratilmadi (kompyuter ulanmagan). O'rniga Fluent Emoji va o'z vektor rasmlarimiz. Reja: `docs/rasm-promptlari.md`, `assets/manifest.json` |
-| M6. Reliz | ⏳ Buyurtmachida | Pages'ni yoqish va BotFather: `docs/botfather-sozlash.md`. Telefonda tekshirish: `docs/qolda-tekshirish.md` |
+| M5. Grafika | ⏳ Davom etmoqda | Hudhud namuna varag'i va 12 ta orol (AI) tayyor, xaritada ishlatilmoqda. Qolgani hozircha Fluent Emoji va o'z vektor rasmlarimiz. Reja: `docs/rasm-promptlari.md`, `assets/manifest.json` |
+| M6. Reliz | ⏳ Davom etmoqda | Ilova `https://nshakhobiddin.github.io/Game/` manzilida. Qolgani: BotFather (`docs/botfather-sozlash.md`) va telefonda tekshirish (`docs/qolda-tekshirish.md`) |
 
-**Sinovlar:** 62 ta birlik testi va 44 ta brauzer sinovi: 12 o'yin × 3 bosqichda oxirigacha o'ynash, raketa viktorinasi va qobiqning 7 ta sinovi (birinchi ochilish va saqlanish, albom, darvoza va uning qulflanishi, ota-ona oynasi, ma'lumotni o'chirish, vaqt tugashi, maxfiylik sahifasi). **Hajm:** birinchi ochilish 32 KB JS + 7 KB CSS (gzip), eng katta o'yin bo'lagi 11 KB, butun ilova 1,1 MB (chegara 6 MB).
+**Sinovlar:** 62 ta birlik testi va 45 ta brauzer sinovi: 12 o'yin × 3 bosqichda oxirigacha o'ynash, raketa viktorinasi va qobiqning 8 ta sinovi (birinchi ochilish va saqlanish, albom, darvoza va uning qulflanishi, ota-ona oynasi, ma'lumotni o'chirish, vaqt tugashi, maxfiylik sahifasi, orol rasmlari va ularning zaxirasi). **Hajm:** birinchi ochilish 32 KB JS + 7 KB CSS (gzip), eng katta o'yin bo'lagi 11 KB, butun ilova 1,5 MB (chegara 6 MB).
 
 ### 21.2. TZdan farqlar va sabablari
 

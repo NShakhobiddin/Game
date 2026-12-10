@@ -1,6 +1,9 @@
 # Hudhud: sun'iy intellekt rasmlari rejasi
 
 ## Hozirgi holat
+
+**2026-yil 10-dekabr:** Hudhud namuna varag'i va 12 ta orol tayyor (buyurtmachi yaratdi). Orollar xaritada ishlatilmoqda: `public/img/g/isle-*.webp` (400 px, shaffof chetlari kesilgan, jami 432 KB). Rasm yuklanmasa, xaritada oddiy vektor orol ko'rinadi. Namuna varag'i: `assets/ai/hudhud-sheet.webp`. Navbatdagi: 2-navbat (sahna fonlari).
+
 v1.0 da ilovadagi **hamma rasm tayyor va ishlaydi**, lekin ular sun'iy intellekt bilan emas, ikki yo'l bilan qilingan:
 - **Fluent Emoji Flat** (Microsoft, MIT litsenziyasi): 228 ta rasmcha.
 - **O'z vektor rasmlarimiz** (`art/*.mjs` skriptlari chizadi): 16 ta bayroq, 10 ta sayyora, 8 ta dinozavr va ularning skeleti, 7 ta qurilish mashinasi, 5 ta tana va rentgen ko'rinishi, 8 ta milliy cholg'u, yo'l belgilari, allomalar, Hudhudning o'zi.
